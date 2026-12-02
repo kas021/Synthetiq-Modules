@@ -7,12 +7,12 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 171,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-171.zip",
+  "bundleVersion": 172,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-172.zip",
   "minAppVersion": "9.0.112",
   "modules": [
     {
-      "file": "modules/Synthetiq-Anime-1.0.5-beta.8.zip",
+      "file": "modules/Synthetiq-Anime-1.0.5-beta.9.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "English Anime",
@@ -24,7 +24,11 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/synthetiq-anime-1.0.2.png"
       },
+      "compatibility": {
+        "anigo": 1
+      },
       "changelog": [
+        "1.0.5-beta.9: Adds AniGo import metadata (an anigo block in module.json). Playback now changes for Synthetiq Player too: a validated AniKage backup route is used as soon as it is ready instead of waiting out a stalled Vidhawk request (up to about 6 s), a Vidhawk route that answers first still wins, and an episode with no source fails fast instead of waiting out the fallback. Search, catalogue and subtitles are unchanged. Owner-requested live-test release with limited testing.",
         "1.0.5-beta.8: Updates provider response and token handling, with exact-title, episode and advertised audio checks on rescue routes. Restores provider-supplied English subtitle tokens and excludes thumbnail/storyboard tracks. Owner-requested live phone test; not full public-app certification. Source availability varies and physical acceptance is pending.",
         "1.0.5-beta.4: Quality labels now report the real verified resolution. A single-height stream shows its actual height (e.g. 720p) instead of a bare \"Auto\", and the duplicate quality rows are gone. Fixes the report that the quality menu had no real options. Streaming and subtitle handling unchanged; captions appear only when the source actually serves a subtitle track.\n",
         "1.0.5-beta.3: Search now groups every season of a show together, in order - searching a show name returns Season 1, 2, 3... (then movies/OVAs/specials) instead of a shuffled list, and result cards now show release years. Fixes the report that users had to type the show name with its season to reach the other seasons.",
@@ -37,7 +41,7 @@
       ]
     },
     {
-      "file": "modules/Synthetiq-Flux-1.0.3-beta.10.zip",
+      "file": "modules/Synthetiq-Flux-1.0.3-beta.11.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "Synthetiq Flux Anime",
@@ -49,7 +53,11 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/synthetiq-flux-1.0.0.png"
       },
+      "compatibility": {
+        "anigo": 1
+      },
       "changelog": [
+        "1.0.3-beta.11: Adds AniGo import metadata (an anigo block in module.json). A validated AniKage backup route is now used as soon as it is ready instead of waiting 2.5 s behind a stalled direct route; a direct route that answers first still wins. A backup search that finds no title or slug now ends at once, so an episode with no source fails fast instead of waiting out the fallback. Search, catalogue, subtitles and language isolation are unchanged. Owner-requested live-test release with limited testing.",
         "1.0.3-beta.10: Prefers a validated Koto route and improves video-variant selection while preserving external HLS renditions. Owner-requested live-test release with limited testing; Wave fallback, captions and device acceptance remain unverified.",
         "1.0.3-beta.5: Fixes episodes that loaded slowly and then failed with \"no verified playable source\". The provider needs 17-45s to answer the FIRST (cold) call for an episode and sometimes never answers, while the next call for the same episode is instant - so the play path now asks twice (both servers in parallel, 9s cap per round, 19s budget) instead of giving up after one 10s round. Cold episodes now play via the labelled AniKage rescue; warm episodes are unchanged. Catalogue, subtitles, quality labels and language isolation untouched.",
         "1.0.3-beta.5: Verified: gate ALL_PASSED (one piece 1180 episodes, attack on titan 25, streams 2/2 real TS media); house tester PASSED with 0 warnings; cold episode measured playable at 18.0s.",
