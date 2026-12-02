@@ -65,6 +65,8 @@ jobs:
           done
       - name: Test publication guard
         run: node --test scripts/public_release_guard.test.mjs
+      - name: Test repository index builder
+        run: node --test scripts/build_repository.test.mjs
       - name: Test AniKage packaged module
         run: node --test scripts/anikage_module.test.cjs
       - name: Test WeebCentral chapter order
