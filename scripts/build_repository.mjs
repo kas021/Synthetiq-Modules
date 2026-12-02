@@ -7,7 +7,16 @@ const root = path.resolve(import.meta.dirname, '..');
 const catalogue = JSON.parse(fs.readFileSync(path.join(root, 'catalogue.json'), 'utf8'));
 const privateJwkRaw = process.env.MODULE_REPOSITORY_SIGNING_JWK;
 if (!privateJwkRaw) throw new Error('MODULE_REPOSITORY_SIGNING_JWK is required');
-const privateKey = crypto.createPrivateKey({ key: JSON.parse(privateJwkRaw), format: 'jwk' });
+const privateJwk = JSON.parse(privateJwkRaw);
+const privateKey = crypto.createPrivateKey({ key: privateJwk, format: 'jwk' });
+// Public half only (never d). Informational: it is not part of any signed message,
+// so clients must pin the key rather than trust the value shipped in repository.json.
+const publicKeyJwk = {
+  kty: privateJwk.kty,
+  crv: privateJwk.crv,
+  x: privateJwk.x,
+  y: privateJwk.y,
+};
 const existingIndexPath = path.join(root, 'repository.json');
 const existingIndex = fs.existsSync(existingIndexPath)
   ? JSON.parse(fs.readFileSync(existingIndexPath, 'utf8'))
@@ -111,11 +120,25 @@ function validatePresentation(item) {
   }
 }
 
+function validateCompatibility(item) {
+  if (item.compatibility == null) return;
+  const value = item.compatibility;
+  if (typeof value !== 'object' || Array.isArray(value)) {
+    throw new Error(`${item.file} has invalid compatibility metadata`);
+  }
+  for (const [client, level] of Object.entries(value)) {
+    if (!client || !Number.isInteger(level) || level < 0) {
+      throw new Error(`${item.file} has invalid compatibility entry: ${client}`);
+    }
+  }
+}
+
 const ids = new Set();
 const identities = new Set();
 const identityNumbers = new Set();
 const modules = catalogue.modules.map((item) => {
   validatePresentation(item);
+  validateCompatibility(item);
   const absolute = path.join(root, item.file);
   if (!fs.existsSync(absolute)) throw new Error(`Missing ${item.file}`);
   if (fs.statSync(absolute).size > 15 * 1024 * 1024) throw new Error(`${item.file} exceeds 15 MB`);
@@ -157,6 +180,7 @@ const modules = catalogue.modules.map((item) => {
     publishedAtMs,
     changelog: item.changelog ?? [],
     ...(item.presentation ? { presentation: item.presentation } : {}),
+    ...(item.compatibility ? { compatibility: item.compatibility } : {}),
   };
 });
 
@@ -189,6 +213,7 @@ const index = {
   name: catalogue.name,
   enabled: catalogue.enabled !== false,
   publishedAtMs,
+  publicKeyJwk,
   bundle: {
     version: catalogue.bundleVersion,
     minAppVersion: catalogue.minAppVersion,
