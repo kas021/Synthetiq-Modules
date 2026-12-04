@@ -938,3 +938,32 @@ Bundle 153 signed (`22c2cc6c…`). Testing carries the same certified bytes in t
 - Single module: `git revert 7e823fe` (catalogue returns to 1.1.2; ZIP retained).
 - With bundle: revert `ce84d5a` too, then rebuild the bundle FORWARD (downgrades rejected).
 - Emergency: restore `catalogue.json` from `pre-anikage-113-20261105`.
+
+# SerienStream (new) → 0.2.0-beta.1 (2026-12-04) — first release of a German series source
+
+## Cause
+New source. serienstream.to series/episode playback sits behind an ALTCHA proof-of-work gate; the module solves it locally and returns the hoster HLS master, so no server dependency.
+
+## Change
+NEW module `serienstream-v1` (identity 86, `SP-VID-086-SERIENSTREAM`), version 0.2.0-beta.1, category "Movies & TV". Adds `modules/SerienStream-0.2.0-beta.1.zip` + `assets/module-icons/serienstream.png` and one catalogue entry.
+
+## Pre-publish tag
+`pre-serienstream-publish-20261204`
+
+## Publish commits
+- `b2d84bf` module + icon + catalogue entry
+
+## Certification evidence (on the exact published bytes)
+- Contract check: OK.
+- Reliability matrix: 10/10 sampled episodes across two series returned an HTTP 200 HLS master (`#EXTM3U`), 1–2 s per resolve.
+- Search/details/episode lists verified separately (457 and 26 episodes enumerated, language flags per row, DE and EN tracks).
+
+## Post-publish verification (live)
+- CI run 47446735797: success.
+- Signed index entry: version 0.2.0-beta.1, sha256 `e1060423f578d360e2eb0d9dfa132e6afda3e8f74be5290ab6e55477cbf6a98b`, non-empty signature, release asset URL present.
+- Release asset download SHA-256 == certified ZIP.
+- Icon live: HTTP 200 `image/png`.
+
+## Rollback recipes
+- Single module: `git revert b2d84bf` (entry and icon removed; ZIP retained in `modules/`).
+- Emergency: restore `catalogue.json` from `pre-serienstream-publish-20261204`.
