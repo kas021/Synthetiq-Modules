@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 173,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-173.zip",
+  "bundleVersion": 174,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-174.zip",
   "minAppVersion": "9.0.112",
   "modules": [
     {
@@ -190,7 +190,7 @@
       ]
     },
     {
-      "file": "modules/One-Pace-3.0.6.zip",
+      "file": "modules/One-Pace-3.0.7.zip",
       "presentation": {
         "category": "Specialist",
         "purpose": "One Piece",
@@ -198,6 +198,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/one-pace.png?v=20260812-2"
       },
       "changelog": [
+        "3.0.7: Fixes the empty episode list after the onepace.net redesign. All 478 episodes are back with sub, dub and CC where available; video links are looked up only when you press play and remembered per arc. If onepace.net asks for a browser check after many quick lookups, the episode shows a 'try again' message instead of being bypassed. Links saved by 3.0.6 still play.",
         "3.0.6: Real episode still artwork from the source CDN replaces the onepace.net favicon on cards and details.",
         "3.0.6: April Fools title deduplication; module sub/dub flags verified to mirror the source exactly (486/486, 0 mismatches) — the reported dub gaps (e.g. #166 → #219) are genuinely absent on the source site itself.",
         "3.0.5: Owner-approved promotion of 3.0.4-beta.1; playback code unchanged. Version advances past beta numbering for updater compatibility.",
@@ -362,7 +363,7 @@
       ]
     },
     {
-      "file": "modules/Aniworld-1.3.2.zip",
+      "file": "modules/Aniworld-1.3.3.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "German Anime",
@@ -370,6 +371,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/aniworld.png?v=20260812-2"
       },
       "changelog": [
+        "1.3.3: Fixes the empty home page, search and episode lists after the aniworld.to redesign. Uses the new page addresses (old saved links still open), the new search, the new episode table and hoster buttons, and a new VOE decoder. Doodstream is skipped (bot-protected). If the site turns on its verification check, the episode fails with a clear message; it is never bypassed.",
         "1.3.2: German subtitles fixed — subtitle options are verified before they are listed (empty placeholder tracks are never offered), German sorts first, and the verified tracks are attached to every server, so the picker works on the stream that is playing. The German option no longer appears and disappears between attempts.",
         "1.3.2: Filemoon added — the site's fourth server now resolves (German and English variants), so every episode offers more working servers when VidMoly or Vidhawk is struggling.",
         "1.3.1: Complete reliability certification pass across all platforms (100% / 150 checks passed across app-strict, mobile-ua, and desktop-ua). Verified VidMoly/VOE/Doodstream hoster racing with Vidhawk caption fallback.",
@@ -561,7 +563,7 @@
       ]
     },
     {
-      "file": "modules/JustAnime-1.0.1.zip",
+      "file": "modules/JustAnime-1.0.2.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "English Anime (SUB / DUB)",
@@ -569,6 +571,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/justanime.png"
       },
       "changelog": [
+        "1.0.2: Search now uses the site's full search, so main series such as One Piece and Bleach appear first instead of only five films and specials. Playback now tries MegaPlay (exact requested language, with subtitles) first; AnimeGG moves later because its video server certificate expired. Home, details and episodes are unchanged.",
         "1.0.1: Owner-approved public release — implemented the advertised discovery home (hero + Trending/Popular/Airing/Latest rows with feed pages) and fixed home cards missing artwork.",
         "1.0.0: Official JustAnime (justanime.to) comprehensive anime streaming catalogue with high-speed direct MP4 and HLS video playback",
         "1.0.0: Dual audio synchronization for SUB and DUB tracks across multiple resolvers (AnimeGG, AniNeko, MegaPlay)",
