@@ -825,7 +825,7 @@
       ]
     },
     {
-      "file": "modules/SerienStream-0.2.0-beta.1.zip",
+      "file": "modules/SerienStream-0.2.0-beta.2.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "German Series (DE/EN)",
@@ -838,6 +838,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/serienstream.png?v=20261204-1"
       },
       "changelog": [
+        "0.2.0-beta.2: Fixes installation failing on all app versions (request limits were above what the app allows).",
         "0.2.0-beta.1: First release. German/English series catalogue with search, details, full episode lists and per-episode language choice. Playback solves the site's ALTCHA proof-of-work inside the module and returns the hoster HLS master, so no server or user interaction is needed. Series and episode pages are fully browsable when playback fails."
       ]
     }
