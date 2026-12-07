@@ -167,6 +167,8 @@ const modules = catalogue.modules.map((item) => {
     String(publishedAtMs), assetPath, digest].join('\n');
   return {
     moduleId,
+    // Optional display name (the manifest's own name). Not part of any signed message.
+    ...(text(manifest.name) ? { name: text(manifest.name) } : {}),
     moduleFamilyId,
     moduleIdentity,
     moduleIdentityNumber,
