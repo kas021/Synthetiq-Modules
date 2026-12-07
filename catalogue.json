@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 177,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-177.zip",
+  "bundleVersion": 178,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-178.zip",
   "minAppVersion": "9.0.112",
   "modules": [
     {
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "file": "modules/Synthetiq-Flux-1.0.3-beta.13.zip",
+      "file": "modules/Synthetiq-Flux-1.0.3-beta.14.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "Synthetiq Flux Anime",
@@ -58,6 +58,7 @@
         "anigo": 1
       },
       "changelog": [
+        "1.0.3-beta.14: Fixes a Sub caption track going missing when a source lists a signs-only track before the full dialogue one. Flux treated \"English - Signs & Songs\" and \"English\" as the same track and kept only the first; each track is now kept under its own caption file with its full source label, so AniGo can choose between them. Nothing else changes: search ranking, playback, Dub and the catalogue behave exactly as in beta.13. Limited testing.",
         "1.0.3-beta.13: Fixes search ranking. AniList treats every alternative title as equal, so searching \"Demon Slayer\" put an unrelated title (Onigiri, whose alternative title is \"Demon Slayer\") first. Results are now re-ranked so main English/romaji titles beat alternative titles, with popularity as a tie-breaker. AniList answers are also remembered for 10 minutes so repeat views spend less of AniList's 30-per-minute allowance. Playback is unchanged.",
         "1.0.3-beta.12: Fixes missing English subtitles on Sub episodes served by the AniKage backup route. The backup names its caption files by a bare proxy token rather than a URL, and Flux dropped them, so AniGo refused those Sub clips; Flux now reads them as og.bakayaro.live caption URLs, the same rule Synthetiq Anime uses. Nothing else changes: Dub, the direct route, search and catalogue behave exactly as in beta.11. Owner-requested live-test release with limited testing.",
         "1.0.3-beta.11: Adds AniGo import metadata (an anigo block in module.json). A validated AniKage backup route is now used as soon as it is ready instead of waiting 2.5 s behind a stalled direct route; a direct route that answers first still wins. A backup search that finds no title or slug now ends at once, so an episode with no source fails fast instead of waiting out the fallback. Search, catalogue, subtitles and language isolation are unchanged. Owner-requested live-test release with limited testing.",
