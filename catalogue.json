@@ -7,12 +7,12 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 176,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-176.zip",
+  "bundleVersion": 177,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-177.zip",
   "minAppVersion": "9.0.112",
   "modules": [
     {
-      "file": "modules/Synthetiq-Anime-1.0.5-beta.9.zip",
+      "file": "modules/Synthetiq-Anime-1.0.5-beta.10.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "English Anime",
@@ -28,6 +28,7 @@
         "anigo": 1
       },
       "changelog": [
+        "1.0.5-beta.10: Fixes search ranking. AniList treats every alternative title as equal, so searching \"Demon Slayer\" put an unrelated title (Onigiri) first. Results are now re-ranked so main English/romaji titles beat alternative titles, with popularity as a tie-breaker. AniList answers are also remembered for 10 minutes so repeat views spend less of AniList's 30-per-minute allowance. Playback is unchanged.",
         "1.0.5-beta.9: Adds AniGo import metadata (an anigo block in module.json). Playback now changes for Synthetiq Player too: a validated AniKage backup route is used as soon as it is ready instead of waiting out a stalled Vidhawk request (up to about 6 s), a Vidhawk route that answers first still wins, and an episode with no source fails fast instead of waiting out the fallback. Search, catalogue and subtitles are unchanged. Owner-requested live-test release with limited testing.",
         "1.0.5-beta.8: Updates provider response and token handling, with exact-title, episode and advertised audio checks on rescue routes. Restores provider-supplied English subtitle tokens and excludes thumbnail/storyboard tracks. Owner-requested live phone test; not full public-app certification. Source availability varies and physical acceptance is pending.",
         "1.0.5-beta.4: Quality labels now report the real verified resolution. A single-height stream shows its actual height (e.g. 720p) instead of a bare \"Auto\", and the duplicate quality rows are gone. Fixes the report that the quality menu had no real options. Streaming and subtitle handling unchanged; captions appear only when the source actually serves a subtitle track.\n",
@@ -41,7 +42,7 @@
       ]
     },
     {
-      "file": "modules/Synthetiq-Flux-1.0.3-beta.12.zip",
+      "file": "modules/Synthetiq-Flux-1.0.3-beta.13.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "Synthetiq Flux Anime",
@@ -57,6 +58,7 @@
         "anigo": 1
       },
       "changelog": [
+        "1.0.3-beta.13: Fixes search ranking. AniList treats every alternative title as equal, so searching \"Demon Slayer\" put an unrelated title (Onigiri, whose alternative title is \"Demon Slayer\") first. Results are now re-ranked so main English/romaji titles beat alternative titles, with popularity as a tie-breaker. AniList answers are also remembered for 10 minutes so repeat views spend less of AniList's 30-per-minute allowance. Playback is unchanged.",
         "1.0.3-beta.12: Fixes missing English subtitles on Sub episodes served by the AniKage backup route. The backup names its caption files by a bare proxy token rather than a URL, and Flux dropped them, so AniGo refused those Sub clips; Flux now reads them as og.bakayaro.live caption URLs, the same rule Synthetiq Anime uses. Nothing else changes: Dub, the direct route, search and catalogue behave exactly as in beta.11. Owner-requested live-test release with limited testing.",
         "1.0.3-beta.11: Adds AniGo import metadata (an anigo block in module.json). A validated AniKage backup route is now used as soon as it is ready instead of waiting 2.5 s behind a stalled direct route; a direct route that answers first still wins. A backup search that finds no title or slug now ends at once, so an episode with no source fails fast instead of waiting out the fallback. Search, catalogue, subtitles and language isolation are unchanged. Owner-requested live-test release with limited testing.",
         "1.0.3-beta.10: Prefers a validated Koto route and improves video-variant selection while preserving external HLS renditions. Owner-requested live-test release with limited testing; Wave fallback, captions and device acceptance remain unverified.",
