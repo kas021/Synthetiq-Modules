@@ -10,6 +10,16 @@
   "bundleVersion": 178,
   "bundleFile": "bundles/Synthetiq-Module-Bundle-178.zip",
   "minAppVersion": "9.0.112",
+  "metadataProviders": [
+    {
+      "providerID": "synthetiq-anime-broadcast-calendar",
+      "version": 1,
+      "type": "native",
+      "kind": "calendar",
+      "endpoint": "https://one.synthetiq.uk/player/metadata/v1/calendar",
+      "config": {}
+    }
+  ],
   "modules": [
     {
       "file": "modules/Synthetiq-Anime-1.0.5-beta.10.zip",

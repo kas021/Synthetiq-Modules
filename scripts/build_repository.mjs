@@ -133,6 +133,77 @@ function validateCompatibility(item) {
   }
 }
 
+const metadataProviderFields = new Set(['providerID', 'version', 'type', 'kind', 'endpoint', 'config']);
+
+function safeHttpsEndpoint(value) {
+  if (typeof value !== 'string' || value !== value.trim() || value.length > 2048 ||
+    /[\x00-\x1f\x7f]/.test(value)) return false;
+  let url;
+  try {
+    url = new URL(value);
+  } catch (_) {
+    return false;
+  }
+  const host = url.hostname.toLowerCase();
+  return url.protocol === 'https:' && host && !url.username && !url.password &&
+    (!url.port || url.port === '443') && !url.search && !url.hash && !value.includes('?') &&
+    !value.includes('#') && host !== 'localhost' &&
+    !['.localhost', '.local', '.lan', '.internal'].some((suffix) => host.endsWith(suffix)) &&
+    !/^[0-9.]+$/.test(host) && !host.startsWith('[');
+}
+
+function canonicalConfig(config) {
+  return Object.fromEntries(Object.keys(config).sort().map((key) => [key, config[key]]));
+}
+
+// Mirrors MetadataProviderDeclaration.fromJson/validate in Player V9. Stricter where
+// JS and Dart JSON encodings could disagree (numbers are limited to safe integers).
+function validateMetadataProviders(raw) {
+  if (!Array.isArray(raw) || raw.length > 8) throw new Error('metadataProviders must be an array of at most 8 entries');
+  const providerIds = new Set();
+  return raw.map((entry, i) => {
+    const label = `metadataProviders[${i}]`;
+    if (!entry || typeof entry !== 'object' || Array.isArray(entry)) throw new Error(`${label} must be an object`);
+    for (const key of Object.keys(entry)) {
+      if (!metadataProviderFields.has(key)) throw new Error(`${label} has unsupported field: ${key}`);
+    }
+    const { providerID, version, type, kind, endpoint } = entry;
+    if (typeof providerID !== 'string' || !/^[A-Za-z0-9._-]{1,100}$/.test(providerID)) throw new Error(`${label} has an invalid providerID`);
+    if (providerIds.has(providerID)) throw new Error(`Duplicate metadata provider: ${providerID}`);
+    providerIds.add(providerID);
+    if (version !== 1) throw new Error(`${label} version must be 1`);
+    if (type !== 'native') throw new Error(`${label} type must be native`);
+    if (!['calendar', 'live-guide'].includes(kind)) throw new Error(`${label} kind must be calendar or live-guide`);
+    if (!safeHttpsEndpoint(endpoint)) throw new Error(`${label} endpoint must be a public HTTPS URL without query or fragment`);
+    const config = entry.config ?? {};
+    if (typeof config !== 'object' || Array.isArray(config) || config === null || Object.keys(config).length > 16) {
+      throw new Error(`${label} has invalid config`);
+    }
+    for (const [key, value] of Object.entries(config)) {
+      const badKey = !/^[A-Za-z][A-Za-z0-9_]{0,63}$/.test(key) ||
+        /token|secret|password|credential|api.?key|auth/i.test(key);
+      const badValue = !(value === null || typeof value === 'boolean' ||
+        (typeof value === 'number' && Number.isSafeInteger(value)) ||
+        (typeof value === 'string' && value.length <= 256 && !/[\x00-\x1f\x7f]/.test(value) && value.isWellFormed()));
+      if (badKey || badValue) throw new Error(`${label} has invalid config entry: ${key}`);
+    }
+    const canonical = canonicalConfig(config);
+    if (JSON.stringify(canonical).length > 4096) throw new Error(`${label} config is too large`);
+    return { providerID, version, type, kind, endpoint, config: canonical };
+  });
+}
+
+// Matches MetadataProviderDeclaration.canonicalMessage (no scoreEndpoint support here).
+function metadataProviderMessage(index, provider) {
+  return ['metadata-provider-v1', String(index.schemaVersion), index.repositoryId,
+    String(index.publishedAtMs), provider.providerID, String(provider.version), provider.type,
+    provider.kind, provider.endpoint, JSON.stringify(canonicalConfig(provider.config))].join('\n');
+}
+
+const metadataProviders = catalogue.metadataProviders === undefined
+  ? null
+  : validateMetadataProviders(catalogue.metadataProviders);
+
 const ids = new Set();
 const identities = new Set();
 const identityNumbers = new Set();
@@ -231,6 +302,17 @@ if (Object.keys(defaultModules).length > 0) {
   const defaultsMessage = [index.repositoryId, String(index.publishedAtMs),
     defaultModules.video ?? '', defaultModules.image ?? '', defaultModules.music ?? ''].join('\n');
   index.defaultModulesSignature = sign(defaultsMessage);
+}
+if (metadataProviders) {
+  if (index.schemaVersion !== 1 || !/^[A-Za-z0-9._-]{1,128}$/.test(index.repositoryId) ||
+    !Number.isSafeInteger(index.publishedAtMs) || index.publishedAtMs <= 0) {
+    throw new Error('metadataProviders need schemaVersion 1, a valid repositoryId and publishedAtMs');
+  }
+  // Bound to the same publishedAtMs that is written into this index.
+  index.metadataProviders = metadataProviders.map((provider) => ({
+    ...provider,
+    signature: sign(metadataProviderMessage(index, provider)),
+  }));
 }
 if (existingIndex) {
   if (Number(catalogue.bundleVersion) < Number(existingIndex.bundle.version)) {
