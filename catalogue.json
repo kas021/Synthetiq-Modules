@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 178,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-178.zip",
+  "bundleVersion": 179,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-179.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -737,7 +737,7 @@
       ]
     },
     {
-      "file": "modules/Movy-0.1.0-beta.5.zip",
+      "file": "modules/Movy-0.1.0-beta.6.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (Beta)",
@@ -745,6 +745,7 @@
         "language": "Original audio; source subtitles"
       },
       "changelog": [
+        "0.1.0-beta.6: Faster start. A server wave no longer waits for its slowest server: once one original-audio route is verified, the others get 1.5 s to join as backups and playback starts (Inception ~6 s -> ~2 s, Gladiator ~10 s -> ~4 s in testing). Search now puts the most popular exact-title match first (\"The Batman\" opens the 2022 film, not the 2004 series). Qualities and captions unchanged.",
         "0.1.0-beta.5: Subtitles fixed. Many titles (e.g. Prison Break, Breaking Bad, Dune) showed no subtitles because the first servers asked carry none and real WebVTT files named \".m3u8\" were discarded. Those files are now checked and kept, and when the playing servers have no working English track the next servers are asked for subtitles only (bounded to about 3.5 s). Dead default English tracks are dropped and duplicate languages merged.",
         "0.1.0-beta.5: Tested on the V9 app runtime: working English subtitles on 20/21 sample titles (was 6/21), every title still plays; timing spot-checked against the spoken audio at 0:25, 10:00 and 20:00.",
         "0.1.0-beta.4: New Movy beta for movies and TV. Fresh provider links, source-supplied captions with corrected language labels, separate HLS/MP4 quality groups, real season/episode numbering, bounded requests and provider cooldowns. Availability and subtitle coverage vary; not full-film or physical-device certification."
