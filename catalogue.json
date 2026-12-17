@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 179,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-179.zip",
+  "bundleVersion": 180,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-180.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -823,6 +823,18 @@
       },
       "changelog": [
         "Available in the normal Player V9 repository. Requires Player 9.0.112 or later."
+      ]
+    },
+    {
+      "file": "modules/World-TV-Live-0.1.0-beta.3.zip",
+      "presentation": {
+        "category": "Live TV",
+        "purpose": "World channels",
+        "recommended": false,
+        "language": "Multiple languages"
+      },
+      "changelog": [
+        "0.1.0-beta.3: First release in the main repository. 354 free public channels with logos: UK, US, world news, sports, kids, music, entertainment and documentary, plus Germany, France, Italy, Spain, Canada and India. Availability depends on each broadcaster. Requires Player 9.0.112 or later."
       ]
     },
     {
