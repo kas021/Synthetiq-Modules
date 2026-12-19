@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 181,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-181.zip",
+  "bundleVersion": 182,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-182.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -401,7 +401,7 @@
       ]
     },
     {
-      "file": "modules/MegaKino-1.1.6-beta.3.zip",
+      "file": "modules/MegaKino-1.1.6-beta.4.zip",
       "presentation": {
         "category": "Movies",
         "purpose": "German Movies & Series",
@@ -410,6 +410,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/megakino.png"
       },
       "changelog": [
+        "1.1.6-beta.4: Works again after the site moved address (search and playback were broken for everyone). Follows future site moves, tries video hosts at the same time, and skips hosts that send a broken file. Test: 11/12 titles play (0/12 before).",
         "1.1.6-beta.3: Fixes search and playback after the site moved to megakino30; the module now follows future domain moves automatically. German dub played on 6 of 6 test titles.",
         "1.1.6-beta.2: The source moved again (megakino28). The resolver now follows longer redirect chains and probes the next numbered hosts, so further moves are followed automatically. German dub is still never returned for a Sub request.",
         "1.1.6-beta.2: 20-title test (12 films + first episode of 8 series; playlist and first media segment must load): 16/20, up from 0/20. Exact-byte Flutter runtime passed.",
@@ -780,7 +781,7 @@
       ]
     },
     {
-      "file": "modules/SerienStream-0.2.0-beta.2.zip",
+      "file": "modules/SerienStream-0.2.0-beta.3.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "German Series (DE/EN)",
@@ -793,6 +794,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/serienstream.png?v=20261204-1"
       },
       "changelog": [
+        "0.2.0-beta.3: Playback now works in the app, including later episodes in the same session. Finds exact titles like \"Dark\" and \"Friends\"; long shows no longer fail to open (first 32 seasons shown). Test: 12/12 and 12/12 titles play (0/12 before).",
         "0.2.0-beta.2: Fixes installation failing on all app versions (request limits were above what the app allows).",
         "0.2.0-beta.1: First release. German/English series catalogue with search, details, full episode lists and per-episode language choice. Playback solves the site's ALTCHA proof-of-work inside the module and returns the hoster HLS master, so no server or user interaction is needed. Series and episode pages are fully browsable when playback fails."
       ]
