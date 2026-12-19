@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 182,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-182.zip",
+  "bundleVersion": 183,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-183.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -248,7 +248,7 @@
       ]
     },
     {
-      "file": "modules/X-Stream-1.3.5-beta.2.zip",
+      "file": "modules/X-Stream-1.3.5-beta.4.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -256,6 +256,8 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/xstream.png"
       },
       "changelog": [
+        "1.3.5-beta.4: Fixes lag on films, including downloaded ones. Videos now start at 1080p instead of 4K. 4K (H.264 High 5.1, about 17-21 Mbps, about 19 GB per film) stuttered on many phones and TV sticks, even from a finished download. The \"Auto\" option, which downloads as 4K, is also removed when 4K is offered. 1080p, 720p and 480p stay in the menu.",
+        "1.3.5-beta.4: Tested: 10/10 sample films and series played at 1080p with a middle segment loaded, and the module tester scored 100%. The release gate's one miss (Bleach) is the same on beta.2.",
         "1.3.5-beta.2: Fixed a V9 app bug where the built-in Movy backup replaced X-Stream's own search and episode handlers. The backup is now fully isolated and uses the fixed Movy 0.1.0-beta.5 subtitle logic.",
         "1.3.5-beta.2: Tested on the V9 app runtime: 15/15 sample videos loaded and 14/15 had working English subtitles. Some English subtitles come from a third-party service with a shared daily limit and can be missing late in the day (UTC).",
         "1.3.5-beta.1: Playback reliability — the provider's own servers now fail on most titles, so when they return nothing playable the module falls back to an isolated backup resolver (movie and series episodes by TMDB id). The backup carries original audio only and is never used for Dub.",
@@ -679,7 +681,7 @@
       ]
     },
     {
-      "file": "modules/Movy-0.1.0-beta.7.zip",
+      "file": "modules/Movy-0.1.0-beta.8.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -687,6 +689,8 @@
         "language": "Original audio; source subtitles"
       },
       "changelog": [
+        "0.1.0-beta.8: Fixes lag on films, including downloaded ones. 4K and \"Auto\" are no longer offered: 4K (H.264 High 5.1, about 17 Mbps, about 19 GB per film) stuttered on many phones and TV sticks, even from a finished download, and \"Auto\" downloaded as 4K. 1080p (default), 720p and 480p stay in the menu.",
+        "0.1.0-beta.8: Tested: 10/10 sample films and series played at 1080p with a middle segment loaded, the module tester scored 100%, and the release gate is ALL_PASSED.",
         "0.1.0-beta.7: More reliable. Skips wrong-length and wrong-episode streams, starts at 1080p instead of 4K (4K is still in the quality menu) so films stop buffering, retries brief server errors, drops three dead servers and adds a backup source for when the main servers fail. 28 test titles: 27/28 and 28/28 playable (was 26/28 and 27/28).",
         "0.1.0-beta.6: Faster start. A server wave no longer waits for its slowest server: once one original-audio route is verified, the others get 1.5 s to join as backups and playback starts (Inception ~6 s -> ~2 s, Gladiator ~10 s -> ~4 s in testing). Search now puts the most popular exact-title match first (\"The Batman\" opens the 2022 film, not the 2004 series). Qualities and captions unchanged.",
         "0.1.0-beta.5: Subtitles fixed. Many titles (e.g. Prison Break, Breaking Bad, Dune) showed no subtitles because the first servers asked carry none and real WebVTT files named \".m3u8\" were discarded. Those files are now checked and kept, and when the playing servers have no working English track the next servers are asked for subtitles only (bounded to about 3.5 s). Dead default English tracks are dropped and duplicate languages merged.",
