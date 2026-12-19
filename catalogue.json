@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 183,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-183.zip",
+  "bundleVersion": 184,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-184.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -22,7 +22,7 @@
   ],
   "modules": [
     {
-      "file": "modules/Synthetiq-Anime-1.0.5-beta.10.zip",
+      "file": "modules/Synthetiq-Anime-1.0.5-beta.11.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "English Anime",
@@ -38,6 +38,7 @@
         "anigo": 1
       },
       "changelog": [
+        "1.0.5-beta.11: Search, home and episode counts keep working when AniList is rate-limited or down. The module falls back to Kitsu (then Jikan) and waits 60 s before retrying AniList after a 429. Playback unchanged. Tester 100%; app runtime pass.",
         "1.0.5-beta.10: Fixes search ranking. AniList treats every alternative title as equal, so searching \"Demon Slayer\" put an unrelated title (Onigiri) first. Results are now re-ranked so main English/romaji titles beat alternative titles, with popularity as a tie-breaker. AniList answers are also remembered for 10 minutes so repeat views spend less of AniList's 30-per-minute allowance. Playback is unchanged.",
         "1.0.5-beta.9: Adds AniGo import metadata (an anigo block in module.json). Playback now changes for Synthetiq Player too: a validated AniKage backup route is used as soon as it is ready instead of waiting out a stalled Vidhawk request (up to about 6 s), a Vidhawk route that answers first still wins, and an episode with no source fails fast instead of waiting out the fallback. Search, catalogue and subtitles are unchanged. Owner-requested live-test release with limited testing.",
         "1.0.5-beta.8: Updates provider response and token handling, with exact-title, episode and advertised audio checks on rescue routes. Restores provider-supplied English subtitle tokens and excludes thumbnail/storyboard tracks. Owner-requested live phone test; not full public-app certification. Source availability varies and physical acceptance is pending.",
@@ -52,7 +53,7 @@
       ]
     },
     {
-      "file": "modules/Synthetiq-Flux-1.0.3-beta.14.zip",
+      "file": "modules/Synthetiq-Flux-1.0.3-beta.15.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "Synthetiq Flux Anime",
@@ -68,6 +69,7 @@
         "anigo": 1
       },
       "changelog": [
+        "1.0.3-beta.15: Search, home and episode counts keep working when AniList is rate-limited or down. The module falls back to Kitsu (then Jikan). Playback unchanged. Tested with AniList forced off: search, home, feeds, details, episodes and 5/5 streams OK; tester 100%; app runtime pass.",
         "1.0.3-beta.14: Fixes a Sub caption track going missing when a source lists a signs-only track before the full dialogue one. Flux treated \"English - Signs & Songs\" and \"English\" as the same track and kept only the first; each track is now kept under its own caption file with its full source label, so AniGo can choose between them. Nothing else changes: search ranking, playback, Dub and the catalogue behave exactly as in beta.13. Limited testing.",
         "1.0.3-beta.13: Fixes search ranking. AniList treats every alternative title as equal, so searching \"Demon Slayer\" put an unrelated title (Onigiri, whose alternative title is \"Demon Slayer\") first. Results are now re-ranked so main English/romaji titles beat alternative titles, with popularity as a tie-breaker. AniList answers are also remembered for 10 minutes so repeat views spend less of AniList's 30-per-minute allowance. Playback is unchanged.",
         "1.0.3-beta.12: Fixes missing English subtitles on Sub episodes served by the AniKage backup route. The backup names its caption files by a bare proxy token rather than a URL, and Flux dropped them, so AniGo refused those Sub clips; Flux now reads them as og.bakayaro.live caption URLs, the same rule Synthetiq Anime uses. Nothing else changes: Dub, the direct route, search and catalogue behave exactly as in beta.11. Owner-requested live-test release with limited testing.",
@@ -81,7 +83,7 @@
       ]
     },
     {
-      "file": "modules/AniPM-0.1.0-beta.10.zip",
+      "file": "modules/AniPM-0.1.0-beta.11.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "English Anime (AniPM)",
@@ -94,6 +96,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/anipm.png?v=20260927-1"
       },
       "changelog": [
+        "0.1.0-beta.11: AniPM's own servers are blocked by Cloudflare and its MegaPlay backup is gone, so the AniKage backup carries playback. That backup now finds shows by AniList id (Kingdom and others play again), tries a second provider when the first is missing, and passes captions through. App runtime pass.",
         "0.1.0-beta.10: Hides explicit adult (hentai) titles from Home, Browse and Search, using a built-in list of titles AniList marks as adult (matched by AniList/MAL ID and exact title). Regular shows, including ecchi and mature series, are not affected. Details, episodes, streams and subtitles are unchanged from beta.9. Owner-approved release.",
         "0.1.0-beta.9: Adds an alternative Koto playback route when the primary source fails, with exact-title, episode and advertised-audio checks. Owner-requested live-test release; the primary provider denial is not fixed, and caption/audio/device acceptance remains unverified.",
         "0.1.0-beta.4: Fixes user reports on downloads and playback - the module now defaults to its muxed video+audio engine (single stream whose timestamps were verified against the manifest across a full episode), so downloads keep their audio and A/V drift is gone; the AniPM engine remains selectable as the alternate server.",
@@ -103,7 +106,7 @@
       ]
     },
     {
-      "file": "modules/AniKoto-5.0.6-beta.3.zip",
+      "file": "modules/AniKoto-5.0.6-beta.4.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "Anime",
@@ -112,6 +115,8 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/anikoto.png?v=20260812-2"
       },
       "changelog": [
+        "5.0.6-beta.4: The site moved to anikototv.bz; the module now uses it first (old addresses kept as backups).",
+        "5.0.6-beta.4: Search puts the main series first. It uses the site's own type and episode count, so OVAs, recaps and movies no longer come before the TV show (Demon Slayer, Re:Zero, Haikyuu, Code Geass). Japanese titles now match too (\"Oshi no Ko\" finds My Star; \"Haikyuu\" finds Haikyu!!). Playback unchanged. Tested: 20/20 random sub/dub plays, tester 100%, app runtime pass.",
         "5.0.6-beta.3: Faster cached lookups with verified embed IDs, provider-scoped caches, safer fallback language checks and preserved external audio/subtitle playlists. Stops returning unrelated videos when embed metadata is unavailable. Owner-approved LIVE BETA: sampled media, runtime and regression checks passed; full certification and native phone acceptance remain pending. S2 retains the same opening-language detector flag observed on the previous live build. Existing source availability and backup-only-Dub limitations remain.",
         "5.0.5-beta.7: Updates provider response and token handling, same-episode/audio checks and Retry-After handling. Experimental owner-requested live-test release: repeated-open failures and source/DNS availability remain unresolved. Do not treat this as a certified reopen fix.",
         "5.0.5-beta.2: Restores stream resolution on the current rescue CDN routes (Sub and Dub). Fixes titles failing to load on the released app by raising the in-app probe budget (2MB to 4MB), extending the resolution deadline (3s to 5s), accepting size-capped reachability, and preferring routes without player-broken segment names. Subtitle tracks unchanged; verified on the released app runtime and S2.",
@@ -169,7 +174,7 @@
       ]
     },
     {
-      "file": "modules/DramaCool-1.0.4.zip",
+      "file": "modules/DramaCool-1.0.5-beta.1.zip",
       "presentation": {
         "category": "Drama",
         "purpose": "Asian Drama (Korean / Chinese / Japanese)",
@@ -178,6 +183,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/dramacool.png"
       },
       "changelog": [
+        "1.0.5-beta.1: Shows with an empty episode list on the site no longer show episodes from other shows (from the 'latest episodes' sidebar). Tester result unchanged; app runtime pass for Goblin.",
         "1.0.4: Fixes playback after the old embed route was removed (now uses the host's current player), and search puts the closest title first. Played on 5 of 6 test titles; some older shows are unavailable from the host.",
         "1.0.3: Subtitles fixed for VidMoly-hosted dramas. The player page lists its caption files outside the video stream and the module never read that list, so BL and other dramas on VidMoly played without subtitles. Those tracks now appear (English first).",
         "1.0.3: Home rows no longer show cards that have no poster.",
@@ -272,7 +278,7 @@
       ]
     },
     {
-      "file": "modules/Miruro-4.1.3-beta.7.zip",
+      "file": "modules/Miruro-4.1.3-beta.8.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "Anime",
@@ -280,6 +286,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/miruro.png"
       },
       "changelog": [
+        "4.1.3-beta.8: Plays again. Its old source (hianimes.ru) has expired, so every show had 0 episodes. Episodes and streams now come from KickAssAnime's plain HLS (all qualities in one stream, all subtitle tracks). Dub is shown only where the source has an English track. Tested: 16 titles in Node, and the app runtime passes for Jujutsu Kaisen and Frieren.",
         "4.1.3-beta.7: Repairs current embed extraction and refreshes links on reopen/retry; updates the Miruro domain; adds explicit season/part matching guards and stops listing invented playable episodes when the source has none. Owner-approved limited update: sampled media/runtime checks passed; complex aliases remain best-effort, and simulator, physical-device, full-episode and subtitle acceptance remain unverified.",
         "4.1.2: Fixed Re:ZERO search and episode mapping collision with Jujutsu Kaisen using Dice token similarity and season isolation",
         "4.1.2: Added query relevance re-ranking across AniList and Kitsu to prioritize exact series matches over spinoffs and commercials",
@@ -510,7 +517,7 @@
       ]
     },
     {
-      "file": "modules/KickAssAnime-4.2.0.zip",
+      "file": "modules/KickAssAnime-4.2.1.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "English Anime",
@@ -518,6 +525,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/kickassanime.png?v=20261008-1"
       },
       "changelog": [
+        "4.2.1: Search works again. The site moved from kaa.lt to kaa.al, and the old address's redirect turned search into a failed request, so every search came back empty. Tested: 6/10 random plays (the misses are dubs the site doesn't have and a title it doesn't carry; 4.2.0 is 0/4 now), app runtime pass.",
         "4.2.0: Search now finds titles the way users type them - generated punctuation variants (colon at any word boundary, 'dr.' forms, year parentheses, tail-tokens fallback) plus merged results take the natural-query hit rate to 24/24 (was 22/24) and a season-qualified hard set from 2/8 to 8/8. Season/part variants of a show are grouped and ordered (base, Cour/Part, Season 2, 3..., then specials/OVAs/movies) with release years on cards. The home now serves 6 rows (adds Recently Added, Popular Shows and Coming Soon) in one parallel fan-out. Module icon added.",
         "4.1.0: Correct provider subtitle language labels, including wrapped metadata; unknown tracks are no longer labelled English",
         "4.1.0: Expose usable server alternatives with matching captions and headers; preserve audio-safe Auto quality",
