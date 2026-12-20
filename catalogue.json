@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 185,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-185.zip",
+  "bundleVersion": 186,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-186.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -787,6 +787,548 @@
         "0.2.0-beta.3: Playback now works in the app, including later episodes in the same session. Finds exact titles like \"Dark\" and \"Friends\"; long shows no longer fail to open (first 32 seasons shown). Test: 12/12 and 12/12 titles play (0/12 before).",
         "0.2.0-beta.2: Fixes installation failing on all app versions (request limits were above what the app allows).",
         "0.2.0-beta.1: First release. German/English series catalogue with search, details, full episode lists and per-episode language choice. Playback solves the site's ALTCHA proof-of-work inside the module and returns the hoster HLS master, so no server or user interaction is needed. Series and episode pages are fully browsable when playback fails."
+      ]
+    },
+    {
+      "file": "modules/Attack-on-Titan-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Asura-Scans-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/asura-scans.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Ichi-the-Witch-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Blue-Lock-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/One-Punch-Man-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/one-punch-man.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Kingdom-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/MangaDex-Espa-ol-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "es",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangadex-es.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Manga-Demon-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/demonicscans.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/MangaRead-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangaread.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Aqua-Manga-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/aquamanga.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Mangasushi-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangasushi.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/ManhuaPlus-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/manhuaplus.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Dynasty-Reader-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/dynasty-scans.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/ReadManga-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/readmanga.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/OriYami-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/oriyami.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Mgeko-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mgeko.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/MangaFreak-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangafreak.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/MangaMikan-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangamikan.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/MangaTown-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangatown.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/MangaCherri-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangacherri.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Mangapill-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangapill.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Aniverse-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "French",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/aniverse.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/MangaBerri-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangaberri.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/MangaK-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangak.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/MangaDE-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangade.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/ManhuaBuddy-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/manhuabuddy.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/MangaDoom-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangadoom.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Mangafox-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/fanfox.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/WEBTOON-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/webtoons.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/MangaHere-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangahere.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/SushiScan-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "French",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/sushiscan.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Lnori-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Novels",
+        "purpose": "Novels",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/lnori.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and text."
+      ]
+    },
+    {
+      "file": "modules/Wikisource-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Novels",
+        "purpose": "Novels",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/wikisource.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and text."
+      ]
+    },
+    {
+      "file": "modules/Wikibooks-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Novels",
+        "purpose": "Novels",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/wikibooks.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and text."
+      ]
+    },
+    {
+      "file": "modules/NovelCool-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Novels",
+        "purpose": "Novels",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/novelcool.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and text."
+      ]
+    },
+    {
+      "file": "modules/ReadNovelFull-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Novels",
+        "purpose": "Novels",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/readnovelfull.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and text."
+      ]
+    },
+    {
+      "file": "modules/SCP-Foundation-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Novels",
+        "purpose": "Novels",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/scp-wiki.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and text."
+      ]
+    },
+    {
+      "file": "modules/Internet-Archive-Scans-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "Multiple languages",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/internet-archive.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Grabber-Zone-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/grabber-zone.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
+      ]
+    },
+    {
+      "file": "modules/Internet-Archive-Text-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Novels",
+        "purpose": "Novels",
+        "recommended": false,
+        "language": "Multiple languages",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/internet-archive-text.png?v=20261220-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and text."
+      ]
+    },
+    {
+      "file": "modules/MangaWorld-1.0.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "Italian",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangaworld.png?v=20261220-1"
+      },
+      "changelog": [
+        "1.0.1: Fixed after the site moved to a new address and changed its layout. Search, chapters and pages work again."
+      ]
+    },
+    {
+      "file": "modules/YSK-Comics-1.0.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/yskcomics.png?v=20261220-1"
+      },
+      "changelog": [
+        "1.0.1: Very short searches no longer show an error."
       ]
     }
   ]
