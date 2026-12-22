@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 189,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-189.zip",
+  "bundleVersion": 190,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-190.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -730,7 +730,7 @@
       ]
     },
     {
-      "file": "modules/World-TV-Live-0.1.0-beta.3.zip",
+      "file": "modules/World-TV-Live-0.1.0-beta.4.zip",
       "presentation": {
         "category": "Live TV",
         "purpose": "World channels",
@@ -738,6 +738,7 @@
         "language": "Multiple languages"
       },
       "changelog": [
+        "0.1.0-beta.4: Now 978 channels (was 354). Adds Italy, India, Arabic, Spain, Latin America, Greece, Poland, Turkey, wider Europe, Asia, Africa and more. The new channels still load if the main channel index is down, and some have a backup stream. 21 old channels that stopped working were removed. Some channels only play in their own country. Requires Player 9.0.112 or later.",
         "0.1.0-beta.3: First release in the main repository. 354 free public channels with logos: UK, US, world news, sports, kids, music, entertainment and documentary, plus Germany, France, Italy, Spain, Canada and India. Availability depends on each broadcaster. Requires Player 9.0.112 or later."
       ]
     },
