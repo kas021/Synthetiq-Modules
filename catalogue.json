@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 186,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-186.zip",
+  "bundleVersion": 187,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-187.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -620,19 +620,6 @@
       ]
     },
     {
-      "file": "modules/MGRead-LikeManga-1.0.1.zip",
-      "presentation": {
-        "category": "Manga",
-        "purpose": "Manga",
-        "language": "English",
-        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mgread.png?v=20260918-1"
-      },
-      "changelog": [
-        "1.0.1: Owner-approved public release — chapter lists restored through the source's new reader API (the site redesign removed chapter links from the HTML).",
-        "1.0.0: Initial release — converted from the Synthetiq Manga sources catalogue (mgread) with Player compatibility for search, details, chapters and page images."
-      ]
-    },
-    {
       "file": "modules/ColorizedManga-1.0.0-beta.1.zip",
       "presentation": {
         "category": "Manga",
@@ -1124,7 +1111,7 @@
       ]
     },
     {
-      "file": "modules/MangaDoom-0.1.0-beta.1.zip",
+      "file": "modules/MangaDoom-0.1.1-beta.1.zip",
       "presentation": {
         "category": "Manga",
         "purpose": "Manga",
@@ -1133,6 +1120,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangadoom.png?v=20261220-1"
       },
       "changelog": [
+        "0.1.1-beta.1: The home page and browse feeds load quickly again.",
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
       ]
     },
@@ -1241,7 +1229,7 @@
       ]
     },
     {
-      "file": "modules/ReadNovelFull-0.1.0-beta.1.zip",
+      "file": "modules/ReadNovelFull-0.1.1-beta.1.zip",
       "presentation": {
         "category": "Novels",
         "purpose": "Novels",
@@ -1250,6 +1238,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/readnovelfull.png?v=20261220-1"
       },
       "changelog": [
+        "0.1.1-beta.1: The home page now loads fast enough to show the Popular and Latest lists.",
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and text."
       ]
     },
@@ -1329,6 +1318,122 @@
       },
       "changelog": [
         "1.0.1: Very short searches no longer show an error."
+      ]
+    },
+    {
+      "file": "modules/One-Piece-Manga-Online-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/onepiece-manga-online.png?v=20261222-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: Read One Piece chapters from the One Piece Manga Online source."
+      ]
+    },
+    {
+      "file": "modules/Sakamoto-Days-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "0.1.0-beta.1: Read Sakamoto Days chapters."
+      ]
+    },
+    {
+      "file": "modules/Chikari-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/chikari.png?v=20261222-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: Browse and read manga, manhwa and manhua from Chikari (non-adult only)."
+      ]
+    },
+    {
+      "file": "modules/Comic-Fury-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/comicfury.png?v=20261222-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: Read webcomics hosted on Comic Fury."
+      ]
+    },
+    {
+      "file": "modules/Anime-Sama-Scans-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "French",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/anime-sama.png?v=20261222-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: Read French manga scans from Anime-Sama (separate from the Anime-Sama video module)."
+      ]
+    },
+    {
+      "file": "modules/Inkora-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/inkora.png?v=20261222-1"
+      },
+      "changelog": [
+        "0.1.0-beta.1: Read manhwa through Inkora (aggregator of other scan sites)."
+      ]
+    },
+    {
+      "file": "modules/Haikyuu-1.0.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/haikyuu.png?v=20261222-1"
+      },
+      "changelog": [
+        "1.0.1: Updated Haikyuu to the latest source version."
+      ]
+    },
+    {
+      "file": "modules/The-Beginning-After-The-End-1.0.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/beginning-after-the-end.png?v=20261222-1"
+      },
+      "changelog": [
+        "1.0.1: Updated The Beginning After The End to the latest source version."
+      ]
+    },
+    {
+      "file": "modules/Poseidon-Scans-1.0.1.zip",
+      "presentation": {
+        "category": "Manga",
+        "purpose": "Manga",
+        "recommended": false,
+        "language": "French",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/poseidon-scans.png?v=20261222-1"
+      },
+      "changelog": [
+        "1.0.1: Updated Poseidon Scans to the latest source version."
       ]
     }
   ]
