@@ -11,12 +11,12 @@
     "y": "-AI5LjTt8RR7WVzmB5Stg_usa_DAefxeZaxNN51jit0"
   },
   "bundle": {
-    "version": 188,
+    "version": 189,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/bundle-188/Synthetiq-Module-Bundle-188.zip",
-    "packagePath": "/kas021/Synthetiq-Modules/releases/download/bundle-188/Synthetiq-Module-Bundle-188.zip",
-    "sha256": "3eae48890db6b744e2cee8e0aa5c495a9823f9caebdeee7feeda87e72e9fdc8d",
-    "signature": "5ShJzh4JyDuZ3EgmyAYMiV3MWFOVxQqrEJbPgtve26XrgsS+/MULJuKY4sZisJtL22gJYPXoLYRDqJgSV/u9aw=="
+    "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/bundle-189/Synthetiq-Module-Bundle-189.zip",
+    "packagePath": "/kas021/Synthetiq-Modules/releases/download/bundle-189/Synthetiq-Module-Bundle-189.zip",
+    "sha256": "4eb10bd669ec62a2ecc398e30cc4a3cd5ce981b17de00122dd2dd0b3ff7b0c6e",
+    "signature": "I4hM5djUDRGixZMR2p2PNUV18oOu3avXfdO6UhnQR8CazWDbrLCPSKncg23L0phjTf2bSCYnhyzxoV1Wa/qkXg=="
   },
   "modules": [
     {
@@ -31,7 +31,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-v1-v1.0.5-beta.11/Synthetiq-Anime-1.0.5-beta.11.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-v1-v1.0.5-beta.11/Synthetiq-Anime-1.0.5-beta.11.zip",
       "sha256": "e3b05fc13f9e2f3165e7f27ada057435ba90b8b18a7cce19d10ec41f5d88cfb1",
-      "signature": "S6QA9nLXbIzzWs88XXfkPfJt7WqdaW77lpVqydTGWtEm8xHUI5qXtgK9/N9Pe6vmAsOPTLEpYpE4DXmaiIvwxw==",
+      "signature": "VBwsUsyA/FNgGwjGEFe+hKki/Gjl6O5Aj8MVkiF2UzRS2IKcMRyyX5u9var3//M0JrZTWG8oQtiiHK8lRi/caw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.5-beta.11: Search, home and episode counts keep working when AniList is rate-limited or down. The module falls back to Kitsu (then Jikan) and waits 60 s before retrying AniList after a 429. Playback unchanged. Tester 100%; app runtime pass.",
@@ -74,7 +74,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-direct-v1.0.3-beta.15/Synthetiq-Flux-1.0.3-beta.15.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-direct-v1.0.3-beta.15/Synthetiq-Flux-1.0.3-beta.15.zip",
       "sha256": "610a8080412992e659b61950883da126ea2fc632dff5b46a4c930e98ee54064a",
-      "signature": "KCefp7ek8FGLczZ/ftMmL4+CC8hQqQOQL4FXtk8jiEKQvdiHLrxJeCb3kStF9RJgqtpAjU/y93uB7Y7ikR5Mkg==",
+      "signature": "mcS+K3D59VSrSGTh4LDvVIEmoittawyJYK1u+vXHrgsZMxnCbLLwGIX1J2+c8QM+ZeMbu6d+vW2sE0rroIEYWg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.3-beta.15: Search, home and episode counts keep working when AniList is rate-limited or down. The module falls back to Kitsu (then Jikan). Playback unchanged. Tested with AniList forced off: search, home, feeds, details, episodes and 5/5 streams OK; tester 100%; app runtime pass.",
@@ -116,7 +116,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-anipm-v1-v0.1.0-beta.11/AniPM-0.1.0-beta.11.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-anipm-v1-v0.1.0-beta.11/AniPM-0.1.0-beta.11.zip",
       "sha256": "074814e054189b619dbf15bf4928caa17a85939fcd4b82e92ec56640a0a06a0a",
-      "signature": "GH2g1xjuLhndDJCg11iruIG7QYUP51RQKSPGPvmg5ZMAhUkPtUTR+RfPGqodagbFi8HWq4ljqXHDWP1czZwOJg==",
+      "signature": "Cfdm+IU1BNR7yravrx0qshQWJTkN8C14/3ilngZ0DjdwxFLapA5bEM6S39et1Nd4GNJC6hx4gfgBfbv5A4JIAg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.11: AniPM's own servers are blocked by Cloudflare and its MegaPlay backup is gone, so the AniKage backup carries playback. That backup now finds shows by AniList id (Kingdom and others play again), tries a second provider when the first is missing, and passes captions through. App runtime pass.",
@@ -151,7 +151,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-anikoto-v4-v5.0.6-beta.4/AniKoto-5.0.6-beta.4.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-anikoto-v4-v5.0.6-beta.4/AniKoto-5.0.6-beta.4.zip",
       "sha256": "9539d18000ef65e8cf2265f881907fde1376834b62e630404973d3ba674ff062",
-      "signature": "gnFtckJqFJqHXZZhL9b+W6A4mClRnRA0ebw0cB7cJEW5MxIJdqo3nNjyC2XPKV7OeXfE6YZX3eu2zs0RNZ6KXA==",
+      "signature": "9uxZVgsNfk+046h0ZSQmLDLhkElr0QyiBQ5V6KAUusxcrtDeMPGplbzOtsq8DRWgxxTGxHtMA/O8s3u6GYzq1Q==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "5.0.6-beta.4: The site moved to anikototv.bz; the module now uses it first (old addresses kept as backups).",
@@ -183,7 +183,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-anikage-v1-v1.1.3/Anikage-1.1.3.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-anikage-v1-v1.1.3/Anikage-1.1.3.zip",
       "sha256": "70002c6570c46129d00e71c9cf623f7b44bc2ddea2cb559933b10ede1554fff4",
-      "signature": "h1rDbzAZ2wbhctXCLexH+0jSfbT3rgH1/tolHjCPCVu74EYL0w3CtQ06DnNma4b+NOLoC9PI3vR2Z1Y01vcg9w==",
+      "signature": "M8xQb+rt4s0cQp1Ivwxzecpx656z7yU75ANS4iE+xZk0+8rkdtjBwNGteiw658lkfCjkTrRJYKX/LjlBpFH62g==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.1.3: Playback restored. The source now hands back an opaque token instead of a direct URL and the module discarded it as \"not a URL\", so every provider looked dead. Tokens are expanded through the source's own proxy now, the live providers (wave/koto/megg) are tried first, and quality labels come from the stream itself (720p/360p) instead of a bare Auto. Verified on the exact bytes: release gate ALL_PASSED.",
@@ -220,7 +220,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-dramacool-v1-v1.0.5-beta.1/DramaCool-1.0.5-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-dramacool-v1-v1.0.5-beta.1/DramaCool-1.0.5-beta.1.zip",
       "sha256": "164301da3243ed80e72d18fb05ffc1aa7911adeb2b3e1f22ca60ea4b9590845d",
-      "signature": "P/ZxrivbfeHRP96vsiSsKrY0jxrod+S4os3aX8SKr0xjE8rkCJUGPXZRzIeYLo2lePwRpzm0C0njJXVb9wTeGw==",
+      "signature": "Y9MGmCoSM3CH3qDbkppjStZh/bJBEbLPFYC7O9B8blt53+qCyz+qJfHd3acTHUs1TbJXc7lDdaAJigVG2/kF1w==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.5-beta.1: Shows with an empty episode list on the site no longer show episodes from other shows (from the 'latest episodes' sidebar). Tester result unchanged; app runtime pass for Goblin.",
@@ -252,7 +252,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-drama-direct-v1-v0.1.0-beta.9/Drama-Direct-0.1.0-beta.9.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-drama-direct-v1-v0.1.0-beta.9/Drama-Direct-0.1.0-beta.9.zip",
       "sha256": "0374dcafd676e190fdcda6a05016510c8f3873e1b421bc049bc9eb8814e5b1ac",
-      "signature": "mz4hGg3byihbHQ5jlMy//5DSfdI3MGTpSAN7IzbsxcSWNDcvBXKRBE5o9kKAhTdeEmNS1DzUexS0TidmtxubZw==",
+      "signature": "9tWJhDk4VutMJpCWCzjeBoQoHw6AXTdbTw5Y/WMfqdcXMTWUdQggwZPi44y2RUNim83p5zEvkFH1vDNxUxcjXg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "Owner-approved public availability of the unchanged 0.1.0-beta.9 prototype; not a fully certified stable release. Existing DramaCool remains unchanged.",
@@ -281,7 +281,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-onepace-v3-v3.0.7/One-Pace-3.0.7.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-onepace-v3-v3.0.7/One-Pace-3.0.7.zip",
       "sha256": "550f6fa13a691b005b0421b4e624e45ed2ab71f912906a7f1b11ba252a37b36a",
-      "signature": "vSMQtzQQwGwNqVf6MIN/A5+VRFf9Ovygggk8dHfknDpT8+465owBgUHyR1fRyNfWXKL38+IiLWLz91kaavrqJg==",
+      "signature": "+/tLMWWF6VmPPkpLUjlszqAXoOUxLT+XBnAHnWy6pgi75/G2HKn/CZRt+3bit2+I8wUCBAjEMoH2A2m/msDAZw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "3.0.7: Fixes the empty episode list after the onepace.net redesign. All 478 episodes are back with sub, dub and CC where available; video links are looked up only when you press play and remembered per arc. If onepace.net asks for a browser check after many quick lookups, the episode shows a 'try again' message instead of being bypassed. Links saved by 3.0.6 still play.",
@@ -314,7 +314,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-animeheaven-v2-1-v4.1.1-beta.1/AnimeHeaven-4.1.1-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-animeheaven-v2-1-v4.1.1-beta.1/AnimeHeaven-4.1.1-beta.1.zip",
       "sha256": "48c550e4961f3c142c67c415924cc6cf13eefc281870645d9707c1d62ce53125",
-      "signature": "BKnkuPt3HSok+WXI+lpSYFKjTawDEnTZIjHUE+Tki52RWPOYy0OYC+3XEfgUI6XeeX5lA0f5K4b9kri9gURYxQ==",
+      "signature": "L+H1XEY68ryVpNJ2TJ7fwMZbFuh7PlKt1L0N777FC+MXY9+F2rq8MmQpEEpwcYqzkIDDRKBxHmOzdYwnv8c2RQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "4.1.1-beta.1: Live phone-test beta: ignore commented-out logo clips and select the active episode player.",
@@ -343,14 +343,15 @@
       "moduleIdentity": "SP-VID-048-XSTREAM",
       "moduleIdentityNumber": 48,
       "contentType": "video",
-      "version": "1.3.5-beta.5",
+      "version": "1.3.5-beta.6",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-xstream-v1-v1.3.5-beta.5/X-Stream-1.3.5-beta.5.zip",
-      "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-xstream-v1-v1.3.5-beta.5/X-Stream-1.3.5-beta.5.zip",
-      "sha256": "53a009cfc89159d5f3050ff2a340ff8811a7a1cc8f5b499fcf3d57f3bcfd60d9",
-      "signature": "AAFiLHBo8RJr0EC/DgymRFIiAXNRPd7+n/E1TbZMYj9qoWQ/0W3o6RjqCe3zJ7SpzFFfGql0CJpTo8Rr1+Tn2Q==",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-xstream-v1-v1.3.5-beta.6/X-Stream-1.3.5-beta.6.zip",
+      "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-xstream-v1-v1.3.5-beta.6/X-Stream-1.3.5-beta.6.zip",
+      "sha256": "41b6559930af5aa22c48cf5dcabea91b0fa13dfd6c4a37af8baa81cea9e71782",
+      "signature": "xML71rW+VnhjzhbNGt5GtHdrrQxoY9RqdZUIr99jbW0Ask4xGHSRFEmN4MxxP4Y4odyQzQF2CML9zGqTNK8W5g==",
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.3.5-beta.6: Fixes videos never starting. The module found the video but could not hand it to the app, so every title timed out after 60 seconds. Test in the app's own engine: 8/8 titles start in about 5-11 seconds (0/4 before).",
         "1.3.5-beta.5: English subtitles now come from the source itself instead of a shared daily-limited service (test evenings: 8/28 -> 26/28 titles with working English subtitles). Dead servers removed, backup asked in parallel so slow starts are shorter (90th percentile 20.9 s -> 10.3 s), wrong-episode streams rejected, exact titles first in search. Keeps the 1080p cap from beta.4. 28/28 test titles play.",
         "1.3.5-beta.4: Fixes lag on films, including downloaded ones. Videos now start at 1080p instead of 4K. 4K (H.264 High 5.1, about 17-21 Mbps, about 19 GB per film) stuttered on many phones and TV sticks, even from a finished download. The \"Auto\" option, which downloads as 4K, is also removed when 4K is offered. 1080p, 720p and 480p stay in the menu.",
         "1.3.5-beta.4: Tested: 10/10 sample films and series played at 1080p with a middle segment loaded, and the module tester scored 100%. The release gate's one miss (Bleach) is the same on beta.2.",
@@ -385,7 +386,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-miruro-v3-v4.1.3-beta.8/Miruro-4.1.3-beta.8.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-miruro-v3-v4.1.3-beta.8/Miruro-4.1.3-beta.8.zip",
       "sha256": "193d0ca3cf6db28e75264a38720faafcfb953c66f1706d2de44955844087a596",
-      "signature": "+KdyL5UftpF105JJCPEcvAT/h042iPc4UB94IuzSCwosPZWWMQqrU8xaQB/syjEbbYtTi3DATaAeumrXAiUvzA==",
+      "signature": "rY2KSIv7HpFzaFFjwIAFAosfr4KRfIxHmMAOD9LhShi8HFVvrBckdVGTtA26qnHY25/qLZirn8OQlj7sEraC5g==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "4.1.3-beta.8: Plays again. Its old source (hianimes.ru) has expired, so every show had 0 episodes. Episodes and streams now come from KickAssAnime's plain HLS (all qualities in one stream, all subtitle tracks). Dub is shown only where the source has an English track. Tested: 16 titles in Node, and the app runtime passes for Jujutsu Kaisen and Frieren.",
@@ -416,7 +417,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-anime-sama-v1-v1.1.3/Anime-Sama-1.1.3.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-anime-sama-v1-v1.1.3/Anime-Sama-1.1.3.zip",
       "sha256": "d57aeb73033421b898840884c0cf25ea35d47cecde649203f0decebacb09098e",
-      "signature": "HNExX28ytQt4k26HYnPoW0p3bvQz4m3WEpH+lIMU71CL/I3hhTqcclyx2R9ALLF8ZSI6Ue4CXi1dtJPWoX85UA==",
+      "signature": "Dshr6wpRBAAohQj3eSeiSMI2Ubc84C5rvcnzdr+55XM+l8TWpCTRCMM9ix8Aiw11Br/olcZUDj/K95L/b1irRg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.1.3: Works again. The site moved to anime-sama.tv and changed how it loads episodes; the module now follows both. Adds Uqload as a backup server. Test: 40/40 random episodes (VOSTFR and VF) play.",
@@ -442,7 +443,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-an1me-v1-v1.1.1/An1me-1.1.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-an1me-v1-v1.1.1/An1me-1.1.1.zip",
       "sha256": "456c6110f16b3e6c3224131f024150d6a5f5444a97481e7fc1be782ba32c06ad",
-      "signature": "6SycDeGZkBd5uagmZoO4xTfdabxjB/Cr/HKDBCK7gTvGRezJYvGPUk+55YRTyi+cV7ASapopicCdLeLb2/hiqw==",
+      "signature": "qtD/4NQz9i/cNklK3RgbmlK5wcn+v9s9IH/xob+ZrA53NKKqOjT6aFq+nNbuBXyupb4FlJb9bmoY+KvaomoXlg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.1.1: Owner-approved public promotion of 1.1.0-beta.4; playback JavaScript unchanged.",
@@ -469,7 +470,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-animeav1-v1-v1.3.0-beta.9/AnimeAV1-1.3.0-beta.9.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-animeav1-v1-v1.3.0-beta.9/AnimeAV1-1.3.0-beta.9.zip",
       "sha256": "833d9133c5ee4271092881aaa3e59ddf291e0f98a2ca542d635db3c16dfab943",
-      "signature": "pyVhJ1JEj+tl90/EQuPpClexQR2+UwI1tbE6oahCzBwk/z43eAhRB7CRu/bXJ2TZM/AAdaBQUgvcdrutLae7Nw==",
+      "signature": "QUHVUwcO6/Cu31nqPTYRYR7Zeov6r21WL/887ShCAddl7teVwFE3IhxtxpEuiYlfWCKhZkZS+ZMPRuPNGTSMZg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.3.0-beta.9: Reduces repeated catalogue requests and rate-limit pressure, corrects unknown language availability after failed checks, and keeps HLS master streams when separate audio/caption tracks are present. Previous tests decoded 30 of 30 attempted routes; this is not a guarantee for every title, language or device.",
@@ -499,7 +500,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-kartoons-v1-v1.1.6/Kartoons-1.1.6.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-kartoons-v1-v1.1.6/Kartoons-1.1.6.zip",
       "sha256": "51cf4eb68cc674c6d4fc334329c18b22a5074004607fb0f2a125f951e56463e3",
-      "signature": "gwN14/C4JkiFrSUwpOvoQqTMHpyvrAOjl+cfTwN/zTdM8OgKfbdjyp9+hdO9xho5ATn1HYHKm/n2/mlpiln/lQ==",
+      "signature": "FESKC3hD+uK+IDaYfcDGPMFF9nftcuDZW6fCUgdXryBjCsSii2qmOORG+I1rHeJDxEtdlljLI6gRf4V2bxWk3w==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.1.6: Repackaged the unchanged 1.1.5 module with exactly one JSON manifest so updates install correctly",
@@ -528,7 +529,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-dramafun-v3-v4.0.1/DramaFun-4.0.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-dramafun-v3-v4.0.1/DramaFun-4.0.1.zip",
       "sha256": "b66d9cfb3f3f5dc53d273c64cf23ba006c8ee9d8ad40342ea6427fba6d825fa9",
-      "signature": "81ced9LgoVl1vdRPbKW7tAR/eMfXZ0FhYsMbwJDbA65UtRkvh91S0P4/7EsyZBn0TWEmGJ4huBHrATbPMqXm3A==",
+      "signature": "VNj7qG6Y0iNGBSz6sVhsPm4wd61drOSDcatG7VIkFmURdBZ8GiNbBrfFL5MNAlaaYjTgKhcFjL1VuIfLxdIg7Q==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "4.0.1: Owner-approved promotion of beta.6 with byte-identical playback JavaScript; featured/paginated browsing, fresh checked providers and source quality metadata.",
@@ -554,7 +555,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-toontales-v1-v4.0.0-beta.1/ToonTales-4.0.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-toontales-v1-v4.0.0-beta.1/ToonTales-4.0.0-beta.1.zip",
       "sha256": "9ba994d25cddefe7d706b89a7660ff8d16484d602f036546db0bb7c48bd4301a",
-      "signature": "84wylfKoLriqnxm5uhae9e5pPuIxmcXX6u+192j9fKde7CQSd7fWNEGljK2j5SW73crPQ/AVeDOyQK5QYC9AIQ==",
+      "signature": "o1ZnVb+6rJfWf0ZEVpzG3or4FQTSfHjR6IN+1+iuiynZCzvj6tS/WpbURG4jGBe1ULoRK6tw0m7O3himDOHzzQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "4.0.0-beta.1: Works again after the site was redesigned. Now lists full shows and characters (for example Tom and Jerry with 161 episodes) as well as single cartoons. Cartoons saved before this update still open. Test: 42/42 random cartoons play.",
@@ -580,7 +581,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-aniworld-v1-v1.3.3/Aniworld-1.3.3.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-aniworld-v1-v1.3.3/Aniworld-1.3.3.zip",
       "sha256": "e6a18b9768747ae97115c2e60f6bf10680a1b59443726ebcfaa537b6e97a209c",
-      "signature": "odgp/E2VS7HQNfgdblma5ItK0CNiux5J6aY3ycc0lNIZ845MejIwxVfAzlXDzU0G3YBMo4hLcxRd6D63UTW1+w==",
+      "signature": "ztu6RWXwwdPU3vv/5cLBy4l062Hp0Gj+7WJeECNfdsEZgwIiHXKmxLoTQu/rFkK/YalFUJxEMvcvZmYe2OsIug==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.3.3: Fixes the empty home page, search and episode lists after the aniworld.to redesign. Uses the new page addresses (old saved links still open), the new search, the new episode table and hoster buttons, and a new VOE decoder. Doodstream is skipped (bot-protected). If the site turns on its verification check, the episode fails with a clear message; it is never bypassed.",
@@ -615,7 +616,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-megakino-v1-v1.1.6-beta.4/MegaKino-1.1.6-beta.4.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-megakino-v1-v1.1.6-beta.4/MegaKino-1.1.6-beta.4.zip",
       "sha256": "7d268003bc4c4344a9020192e87f7a2db2881134738c11bdf780a8cb73cc90d9",
-      "signature": "bOlB/Oc2Gbba7IoD21dLxVQRn9q5eusLZeTGSys2OPvDWxT36aQknvengHsjhBO/O18LKF6mcCpa2Lit+sA/wQ==",
+      "signature": "P1/BXXVMXE5rCsztIVdD0Eo+9zeOB5eWEsu6GZDmsF9K0IJNXteHHiY9xnRe8XA5zGduX5I+wl8aLcOuWsQ8fw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.1.6-beta.4: Works again after the site moved address (search and playback were broken for everyone). Follows future site moves, tries video hosts at the same time, and skips hosts that send a broken file. Test: 11/12 titles play (0/12 before).",
@@ -647,7 +648,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-weebcentral-v2-v4.1.13/WeebCentral-4.1.13.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-weebcentral-v2-v4.1.13/WeebCentral-4.1.13.zip",
       "sha256": "56bb2b59871b13964d3b39458fd51d5133a494fa1a9910b7ef81e0bc8e010840",
-      "signature": "d2jorz+UESPhD2Oq78Ao5Q/KWdBHPXFN2lbRjvZZxMRAWVlb0CYnFvmH1ucD1xMc/IdlhkV5P+bKuY7IbbgJ1g==",
+      "signature": "RsxZpanpoVJUkMd1ULpgqBQo+jZ60pBEW+Aede8VxZHVkYRbRna9NbC8hLqAjuxyE9gku2e7k1cRMrnS+VmRRg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "4.1.13: Fixes chapter order on titles using #, Episode, or Collar labels, including To Your Eternity. Preserves WeebCentral's newest-first order for chapters, specials, and volumes.",
@@ -678,7 +679,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-manga-v1-v1.0.3/Synthetiq-Manga-1.0.3.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-synthetiq-manga-v1-v1.0.3/Synthetiq-Manga-1.0.3.zip",
       "sha256": "048fdfbc80d490a6ff60b7250c304c2128f777ce8ec0ecf4045715d6fb6b5422",
-      "signature": "vIodFcl/zYNehAUdoRDJe0WwHERRzSOdbJqtrbQwwQiWLchmxGQzz8vnx4YJcAurtpQcMm3jcl33iUu+UEif3g==",
+      "signature": "uI58wpAqBhgvokHhYpNmztgpE4jXOTwy03e6vjMzKHZuMrRjV2LgO5UdYumdtWNTUZ576b6Z3QHFiViy0ThqWQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.3: Metadata-only Photo Recommended visibility and embedded logo fix. Content loading code unchanged.",
@@ -706,7 +707,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-atsu-v3-v4.0.5/Atsu-4.0.5.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-atsu-v3-v4.0.5/Atsu-4.0.5.zip",
       "sha256": "3d6dbdb940a1c8c4b78b35cdcd72bcb997bdad30f47e0565726c64dc29e8b840",
-      "signature": "qqsCUPgf99QAkWl34WXO6kv140xU1fRjWO+sWeGmSJKQuQKlhDblOw8mNJncBY5UipYEUD/ZhTAJD9A39tFI5Q==",
+      "signature": "aMfCRno7kJkVMmTLHUgfq0RcqgJwjXDipFD9tIkodOpHFqgnhbAQaaLrThM+b3DMnwmEMT+aQUHMiSqNJdZ1qg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "4.0.5: Metadata-only Photo Recommended visibility and embedded logo fix. Content loading code unchanged.",
@@ -735,7 +736,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-music-hub-v1-v1.1.0/Synthetiq-Music-Hub-1.1.0.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-synthetiq-music-hub-v1-v1.1.0/Synthetiq-Music-Hub-1.1.0.zip",
       "sha256": "a1e755a9b5be89ebd654d5490927a4cae8268d22b092459ff1ae78977544d5cb",
-      "signature": "k1gxs+2Y3N/VHWTjpjjf38VUeJbgqpHrk2rC3lNV3J7gVPiY54OQeB9rDM0ucI3zMxe5zZzbF4KCKfPmQBbtBQ==",
+      "signature": "3tkmJG/6j6O11c2lWDB9q/lb2n42Td3ZTcKYdvsjON+fOlfyVU+HrXEHhuB65x9wL81fyadg8O5rLDtFC91Msw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "Improved exact artist and track matching",
@@ -760,7 +761,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-animeunity-v1-v1.1.0-beta.4/AnimeUnity-1.1.0-beta.4.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-animeunity-v1-v1.1.0-beta.4/AnimeUnity-1.1.0-beta.4.zip",
       "sha256": "e53740c9caa694db37e11ce8ff6e7f6a2cd7fb9cf9fb04ec3a4f01d285baedfc",
-      "signature": "4tr7SR9xbMfbguZaV92IM3ewObJ8XxJ9ls8RlRv/OASv2eRSeDn/y9iYNZ7F7boI+aGoxR++4DOhyZtARJ2sIA==",
+      "signature": "7Pk6m4lyfqabRqaUVQsXiCgBsVramZf6mPNS76LQNL5yJiU97SCdG3hw9YCswXOQd6B5vh1r6tigNaNTkcU+wA==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.1.0-beta.4: Works again. The site moved to animeunity.cv and was rebuilt. Italian sub and dub are now together on one card, and old saved episodes still open. Test: 37/40 random episodes play; the other 3 are not on the site.",
@@ -795,7 +796,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-kickassanime-v3-v4.2.1/KickAssAnime-4.2.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-kickassanime-v3-v4.2.1/KickAssAnime-4.2.1.zip",
       "sha256": "16929b9eb8f6308f39aaede69abc81fec095aa9a2192a2d09ae47faf742bd6e2",
-      "signature": "8xWnGZ6gv5oiLHnjuIVuoC9aXD/84t2q+4EBpGsXPH7Mjew92/JgFzNxZnoPXINZ8jZNzoAUVsZCqDqdu1j4CQ==",
+      "signature": "k7A1p3DIR2bguVQ4TRgxSnamxtU1O8crckgRJi0YB0uuAAij/A5q8swpr5AphonNXr0/QRwStekB7RXw8XqMJQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "4.2.1: Search works again. The site moved from kaa.lt to kaa.al, and the old address's redirect turned search into a failed request, so every search came back empty. Tested: 6/10 random plays (the misses are dubs the site doesn't have and a title it doesn't carry; 4.2.0 is 0/4 now), app runtime pass.",
@@ -828,7 +829,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-shahiid-v1-v2.1.3-beta.4/Shahiid-2.1.3-beta.4.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-shahiid-v1-v2.1.3-beta.4/Shahiid-2.1.3-beta.4.zip",
       "sha256": "c63eaeb7e0b76364cf4c8d102840115ede3437074592a826a7543b41c625879e",
-      "signature": "lYk0tsLUwitsbk+yj0mPR/Qe9XpdaRjOUh0x892VOlPYwG1liHaH96JCi9w21MFjtyUHt+Xl03v2WLlbY6+kLw==",
+      "signature": "vq+10s3TgApyurQnHEkgQaJKVIczSoJTVa+b/woBNkYzxK0lQsoInvTLROzndOCLjA+gEHbkM1uVdt/eyiw7dg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "2.1.3-beta.4: Fixes playback by adding a VOE route when the other mirrors give no usable video. Played on 6 of 6 test titles.",
@@ -865,7 +866,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mugiwara-v1-v1.1.0-beta.5/Mugiwara-1.1.0-beta.5.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mugiwara-v1-v1.1.0-beta.5/Mugiwara-1.1.0-beta.5.zip",
       "sha256": "be79e89310c221091d52c7cc7aaf15ba5aeda2a7b87a74fe9ea66d45901be857",
-      "signature": "Oo8iVOY3NZrZ2tie8Z2snpvRYZZap1PFk1HSDtf0K4z49wMbGYRx1E9WV6M3rqdaQlhKbbhrlKcf3vyHGKWE4w==",
+      "signature": "2Ejasg6XV5vyfx+GUW31egjUWYX7XhvPmyfsSmdqC+P9T/TWiAFQNQS9B0LoLq8v7wKMS2MJOoUQbanaR1bmPA==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.1.0-beta.5: Playback fixed — Sibnet links are now resolved to the final signed video URL on every platform, so episodes that previously spun and never loaded now play.",
@@ -905,7 +906,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-justanime-v1-v1.0.2/JustAnime-1.0.2.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-justanime-v1-v1.0.2/JustAnime-1.0.2.zip",
       "sha256": "89e60683ea360e9fa4f3df8430f59d88eb008d5ad25e8529e20a04163745505c",
-      "signature": "ju6XH6pkD3HlrPZ0Cg/urHZ8j4uta5y4SsZ8m7H/qdo7E2CiIzbD8VDUvNK3GW3V0GGTHtK7AOnLCA1ZUpUNPw==",
+      "signature": "XchGJbjc5Q3NuR08QwODsCX0z1aIB+LC4bdYatG7DszL4GLfcLowzRhmJLe8lQiA53Yv3JOY0rSzfpm/a0NczA==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.2: Search now uses the site's full search, so main series such as One Piece and Bleach appear first instead of only five films and specials. Playback now tries MegaPlay (exact requested language, with subtitles) first; AnimeGG moves later because its video server certificate expired. Home, details and episodes are unchanged.",
@@ -935,7 +936,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-streamingunity-v1-v1.0.5-beta.4/StreamingUnity-1.0.5-beta.4.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-streamingunity-v1-v1.0.5-beta.4/StreamingUnity-1.0.5-beta.4.zip",
       "sha256": "08003bd8e9c6847a154a93b325ba50fbb096a289c13a18c352daa807091170e2",
-      "signature": "gREcBOtjlhZY00QpeKcAS2KQlI0t/qF2m8GxcjnXlPYvBR+3KxWDtGKzQATL9hH03nIZhTRpdU0p6I+ccj8ZiQ==",
+      "signature": "hOcI2DnegVTLYhYc9MIMZAcYZqNg670SvOjqy7+d7zVZvaS7zypg6qXsynv68dVeGPPDwcUlik+b8nuoOXgkbQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.5-beta.4: Subtitles now load. Tracks are delivered as real WebVTT files instead of playlists the player could not read (0 of 100 test tracks loaded before, 100 of 100 now).",
@@ -967,7 +968,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangakatana-v1-v1.0.2/MangaKatana-1.0.2.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangakatana-v1-v1.0.2/MangaKatana-1.0.2.zip",
       "sha256": "66afbc8fea12e05663b38413d1e9ce1250ef4119f682938f1cbd10824197df30",
-      "signature": "zNkxBpNwFtJzntLziOILFAGwyfpKamRbU+r8sbbzNHzmZdDYV7bwM1WO5kingbRzHS4xZYSP9NqxsPy93wVBVg==",
+      "signature": "A1QaCHkm+tOSyYa/EsnQn9SreNnZuTCPGSCuX9QVNrtkU3HIix1LLzHG34uQrLZTEgsE0SZkTrO30Crlej3utw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.2: Owner-approved public release — search works again (source burst-window pacing + retry), synopsis descriptions restored, home/feed section caps and pagination flags corrected.",
@@ -992,7 +993,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-colorizedmanga-v1-v1.0.0-beta.1/ColorizedManga-1.0.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-colorizedmanga-v1-v1.0.0-beta.1/ColorizedManga-1.0.0-beta.1.zip",
       "sha256": "fa26df19a047a5253cdaee76cd6aeba701a4e2cebbc601776654b7b379a0029c",
-      "signature": "5qrU4KpIgdV9qRqyi3oSqU1DzKQeM/FculbbPMD5S/IdniKnwCUILnwqcwZ6RBWaEQXsIujQYlpryfSeFteOHw==",
+      "signature": "SCwzuPRMqCGLrpO7DGoDGvCTn5lhjBe55Cpg3b1hfAFkOOkCgjk5uiQAcAXXXYEfr5UJHYZt0G4aJ+K5jJVVSg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.0-beta.1: Initial public beta converted from the Colorized Manga source module for Synthetiq Player's image/manga reader contract.",
@@ -1018,7 +1019,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-movy-v1-v0.1.0-beta.8/Movy-0.1.0-beta.8.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-movy-v1-v0.1.0-beta.8/Movy-0.1.0-beta.8.zip",
       "sha256": "0b60922159511af488369ada9b03348ea23f6063beece170d5019c749405e009",
-      "signature": "dTXrwYp2LZfuukjF+AadLUv4dsw8V9QdzcvFPxd+rMLJGggc1fFH/YVjJfAc3SE8z8/KBUGnKfHlT0ovdxMYyA==",
+      "signature": "eGBat5fXR7OJcWxmdj8iQ+6ZL8agrnLDPlXT4B7PcyZ/Ql5uQHRtBRmbZkFJZ5Omf8/u6/qyNpdS++42fJ1Gdg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.8: Fixes lag on films, including downloaded ones. 4K and \"Auto\" are no longer offered: 4K (H.264 High 5.1, about 17 Mbps, about 19 GB per film) stuttered on many phones and TV sticks, even from a finished download, and \"Auto\" downloaded as 4K. 1080p (default), 720p and 480p stay in the menu.",
@@ -1048,7 +1049,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-franime-v1-v1.1.0-beta.1/FRAnime-1.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-franime-v1-v1.1.0-beta.1/FRAnime-1.1.0-beta.1.zip",
       "sha256": "cc03bdf0d4a482412ed95abb60a12b3ff26be44329c6c60aafcb9795220d888e",
-      "signature": "Vu+mqtDiLa8uSvy3uGM+p4JG3SkuVNOSDhQSaGC0EBn7hbRI3ACTxkrARzNUi8p32vkcKL/04zk4syylKz1/Zw==",
+      "signature": "azzbdKE0LJQbU05uAYqQv3Y9NX8yudIZ1Xoa+x9/EylhtWnuHgT7N+SiQ7qw/ux3hmLBCP+sBveZuBsXeP1p3w==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.1.0-beta.1: New French anime source with about 2,500 series and films. VOSTFR (Japanese audio, French subtitles) and VF (French dub) are kept separate and never substituted for each other.",
@@ -1074,7 +1075,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-documentaryarea-v1-v1.0.0-beta.2/DocumentaryArea-1.0.0-beta.2.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-documentaryarea-v1-v1.0.0-beta.2/DocumentaryArea-1.0.0-beta.2.zip",
       "sha256": "fc7e4f3cf4524c8b5b733a0b8dda45e980435b2f5c1df102bb51da53cc7c7771",
-      "signature": "3r+hXUt3JByxXRz/G0KPurdQw0r6LwDu4NNjLRX2YXuuQqVwBZknAbNz0lcW4SUnPNHGYVmpqKFv2l+J6x6WkA==",
+      "signature": "w2SogJPU0G0ND6ktKc+2eRViQ6EDX7QLxOvIkLqU5oYTTeaNbdQgf1oVUL2au38mETyLhECwv2qzqCZjRTAr8Q==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.0-beta.2: Fixes playback after the site switched to relative video links. Played on 6 of 6 test titles.",
@@ -1100,7 +1101,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-animeworld-v1-v1.0.0-beta.1/AnimeWorld-1.0.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-animeworld-v1-v1.0.0-beta.1/AnimeWorld-1.0.0-beta.1.zip",
       "sha256": "f3127253ac5e1060b98b683d50142806ff6479afbf51380d03cd53e0afd667c8",
-      "signature": "mCWgHUvx7h+npzPn4RrKYfn0EkdjGJht2pwqOXpFydleJeb6waUXYU/3hiynpqSBP0QTDQpgFT0NAx9ld00nbQ==",
+      "signature": "bGqhZer+3Zhq/0cxuke43TGU4tBvb++Djq8Bz6neqCAh2mNf21YYHbkiRNn9TRA91hpFFp62VGw14lnl2RuZfg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.0-beta.1: New Italian anime source. SUB ITA (Japanese audio, Italian subtitles) and ITA (Italian dub) are combined into one series and never substituted for each other. English titles are searchable (e.g. Attack on Titan finds L'attacco dei Giganti).",
@@ -1125,7 +1126,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-dw-live-v1-v0.1.0-beta.4/DW-Live-0.1.0-beta.4.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-dw-live-v1-v0.1.0-beta.4/DW-Live-0.1.0-beta.4.zip",
       "sha256": "20a1bcee77a5e1f909547431f95912eb23f2d48cb3853d567d77acd547dd6405",
-      "signature": "82uEY9o803UGamqBYuIsZrRBkm5SmUfTQ8yTBS9lgb7iVEKF10kxWzzm91bqPQ3aYVU5xX2bxhBA7NBP8k4buA==",
+      "signature": "WwJG0npS5/VecZGARhlUWX1uU83mjKAq1G2EfypBTV40ASBjYLhwVtDVWJYkU4M/KzSDRd7j1vcGpTShvlRNgA==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "Available in the normal Player V9 repository. Requires Player 9.0.112 or later."
@@ -1148,7 +1149,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-public-sports-live-v1-v0.1.0-beta.5/Public-Sports-Live-0.1.0-beta.5.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-public-sports-live-v1-v0.1.0-beta.5/Public-Sports-Live-0.1.0-beta.5.zip",
       "sha256": "41dff901e53ba0269a04b644b7a59c675dbcab4b4b40198a4b2e4040a596d094",
-      "signature": "fu+nYoH5tvP5mMVxDU6iYdEtMmBOZxe1npZPK3Gl9g4/3Uugb2EO4jlmTrMw2XK0YyYfGL4LT7w9CeCTQ+Dzhw==",
+      "signature": "jTre0Z+JCu0oMfTrcO77M9Pgg67d/eOZFcGX1aOQfwhuJdVAtUK8rXTvWPzSNZ2sALK3v0MzY5VZBWS5w40xWA==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "Available in the normal Player V9 repository. Requires Player 9.0.112 or later."
@@ -1171,7 +1172,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-public-tv-live-v1-v0.1.0-beta.5/Public-TV-Live-0.1.0-beta.5.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-public-tv-live-v1-v0.1.0-beta.5/Public-TV-Live-0.1.0-beta.5.zip",
       "sha256": "34fc7e1a54aec2686935e681d2e1637ff51fe2ac4690d739510662ee9ac0898c",
-      "signature": "JLoMxADz1qTNUAY9y1NM/nn6rWBAMpW8VorMGCQ9GhV2dJQkrLpHvqdQf/WcedDCCTbqm9k5HvTV8DGN5Gjdxg==",
+      "signature": "ZkLtjeaH/SkOXqhBP3HR9deXgIxuwB8cFLqxzzXRUjdz7vHMcsU9FN/HVnsVeQxuFaD6VmbQBYptckjSzdaysA==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "Available in the normal Player V9 repository. Requires Player 9.0.112 or later."
@@ -1194,7 +1195,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-world-tv-live-v1-v0.1.0-beta.3/World-TV-Live-0.1.0-beta.3.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-world-tv-live-v1-v0.1.0-beta.3/World-TV-Live-0.1.0-beta.3.zip",
       "sha256": "1b8d610d473c789e6f145fe8c949d738b27d41f20a4bbb69b3b5a7d221ce4afa",
-      "signature": "ZHW7J4EokmHdgrRKvCpFLq1/P5J5Gyp4DLutasFx/UCOWzNV5vk+yAojgs7zzeTRxd+/aHvWhSL8h1H1A071BA==",
+      "signature": "PPd7E+U150ZQAzYSqOova2FGrIG3dDryC9yE1rhCq0yuv9dxRO0I9pjtml5pnulZvxzxY5rQsAP/NKPVn5mimw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.3: First release in the main repository. 354 free public channels with logos: UK, US, world news, sports, kids, music, entertainment and documentary, plus Germany, France, Italy, Spain, Canada and India. Availability depends on each broadcaster. Requires Player 9.0.112 or later."
@@ -1218,7 +1219,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-serienstream-v1-v0.2.0-beta.3/SerienStream-0.2.0-beta.3.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-serienstream-v1-v0.2.0-beta.3/SerienStream-0.2.0-beta.3.zip",
       "sha256": "b21a0c2e9b8fbd03aa045e17535507c89bc7f61028d5d188e6d5bbcd683b2ebf",
-      "signature": "P1Grb/WpmfbDcqerMm8VWo9RTana3btYoCIfLvPhE9aO1+4ZdGMdDmJjidMaaPZIwltV8gmn4yRg0omcQi0xlw==",
+      "signature": "nbgkid7E466YVNe2PZ7klkf4NUCo9TdHieNHUf7kAThkDpy60TGO5V0I2J7MKuqM8WXB9nHru7Wx9mzXDjPZMA==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.2.0-beta.3: Playback now works in the app, including later episodes in the same session. Finds exact titles like \"Dark\" and \"Friends\"; long shows no longer fail to open (first 32 seasons shown). Test: 12/12 and 12/12 titles play (0/12 before).",
@@ -1249,7 +1250,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-onlyflix-v1-v0.1.0-beta.1/OnlyFlix-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-onlyflix-v1-v0.1.0-beta.1/OnlyFlix-0.1.0-beta.1.zip",
       "sha256": "0e5a104492ed7b2a4a9a22f676e89c41d55d92ade32fa18c17e1ceb60dfe3315",
-      "signature": "pfAxlu9RiHr0LwotBZmgAJ4LZ0nwj8oIGD62JOMUmYxYoXvuPGrctpLz+ZdUg/QErrfy+ODHaiLlJ0uXW4srNQ==",
+      "signature": "901L6cLID/BtPbBNPd89wUJFbZNnojW1j43Af6d2Z2XpU8jlgJirhDxiZ3XIw10qNbEqCGpMZLCKiSfZDbnGpQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: New films and series source. Films are mostly 1080p and series mostly 720p. English subtitles on some films, few on series. Test: 62 of 64 titles the site carries played first time. Known limits: some episodes have no copy on the site, and its Pulp Fiction copy stops at 65 minutes."
@@ -1259,6 +1260,30 @@
         "purpose": "Movies & TV",
         "recommended": false,
         "language": "Original audio"
+      }
+    },
+    {
+      "moduleId": "myflixer-v1",
+      "name": "MyFlixer",
+      "moduleFamilyId": "myflixer_v1",
+      "moduleIdentity": "SP-VID-102-MYFLIXER",
+      "moduleIdentityNumber": 102,
+      "contentType": "video",
+      "version": "0.1.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-myflixer-v1-v0.1.0/MyFlixer-0.1.0.zip",
+      "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-myflixer-v1-v0.1.0/MyFlixer-0.1.0.zip",
+      "sha256": "7937d4e673131943707d84deef9a17b5c72ddc5797fb6ae4019d61970ee55255",
+      "signature": "gVMLYW99oEqDVjkiyUJuVwEFUBVEQAc63lF/EwJI7OPmmQk+NQLFkedR5oNbpGsGN/K34jEyOVM9fQvHLnXzTQ==",
+      "publishedAtMs": 1784986932868,
+      "changelog": [
+        "0.1.0: New films and series source with English subtitles on most titles. Usually starts in 2-3 seconds, 480p to 1080p depending on the title. Test: 14/16 well-known titles and 8/8 random picks play. Not every title is available (for example The Office)."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "recommended": false,
+        "language": "English"
       }
     },
     {
@@ -1273,7 +1298,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-attack-on-titan-v1-v0.1.0-beta.1/Attack-on-Titan-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-attack-on-titan-v1-v0.1.0-beta.1/Attack-on-Titan-0.1.0-beta.1.zip",
       "sha256": "8b04a0a248dfd270678cc99c164485b4e73d858219668c1b22563b20980725f4",
-      "signature": "AR8v2/JARsvPtE2vBI6Z4SAwDIXdgjeWMRofUS6gpuwHYbx5cIb+3tJJBQdF6uHFs/EtHrG66Cx4AoJNkf0naA==",
+      "signature": "v59c2bkX5XsdalVWpfgD5CENlXYNMy8gjkuf5UXXjvcMgZUjxbTACmu4AUr8VqVGbJWmumTXDsVeEVHk1aWt3w==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1297,7 +1322,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-asura-scans-v1-v0.1.0-beta.1/Asura-Scans-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-asura-scans-v1-v0.1.0-beta.1/Asura-Scans-0.1.0-beta.1.zip",
       "sha256": "a17824a9e6379ede7085a48e7bf4858edbbe54a18ce18c24b7af66476e129ae0",
-      "signature": "Zgy6p5icbFhOfm4UNP2YC8riV34bgQtajFsXEI1bx2OwU5pv7s97tjBCoeJOs07S/SpsEePY9uHtyGBfuAEz6g==",
+      "signature": "KK1gWc/olUI5akErEskLA7Td6ZOm+dtys3NAvtzoIvZ4OW2e40ZxhocCZikT4cXxdU2sRVikA1a02lV1WvfZwQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1322,7 +1347,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-ichi-the-witch-v1-v0.1.0-beta.1/Ichi-the-Witch-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-ichi-the-witch-v1-v0.1.0-beta.1/Ichi-the-Witch-0.1.0-beta.1.zip",
       "sha256": "0d68ee02a735c632ef7eb859e4c4873855362d26fed483a6be48aea752d8b855",
-      "signature": "suVjiWOF7dP4lnbD5JcM4a1/2CM2EnyWznGrM3ZZ5zkyEj77Q7zEctZDVDxfAX/xmWw5Qxf4MK09PVJRMCdeQQ==",
+      "signature": "YP3NF/Xu0urlo83/F5kExs1AuSckTLWB1/RCHsvviLeeuSlPSVnHSgHhIBaEvS3dBuze4YYvrGv5sgG3Rf53Rw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1346,7 +1371,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-blue-lock-v1-v0.1.0-beta.1/Blue-Lock-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-blue-lock-v1-v0.1.0-beta.1/Blue-Lock-0.1.0-beta.1.zip",
       "sha256": "e74f3ec5292844d9594c3612c56e01476d9fa7dc6b53c6be7e63e882886782e6",
-      "signature": "hD1hWvngnSkD5v6Z3HpPGfTSkF8205ZCFVem/EfOkFIktQmQ7nfLVh+1DpvWrUmAcFGLwOLPqrdAqSwzLuKgIA==",
+      "signature": "6gIEjeAzgOFkz4mD+wT9EsCuRxdcUx2/T4HwreVNODK3jSuRWaC05f8bkWyH2FCAo6MNGra+TpoiBcEerJf0hw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1370,7 +1395,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-one-punch-man-v1-v0.1.0-beta.1/One-Punch-Man-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-one-punch-man-v1-v0.1.0-beta.1/One-Punch-Man-0.1.0-beta.1.zip",
       "sha256": "d354dc32381a322430865c1fffd7181f2e812c4f278cc7351d7f211ddba0e6f4",
-      "signature": "G+ibSEot9N5jUhA50LeBASQ9wNLAPfP2LMnwxBv745CFUBe6DRP2CECYn1uM4Fx/veeKQV9dyfy/D32hhLba7A==",
+      "signature": "pYMP4yV9Sy3adyIFOT7l/O7QPXCCLY8TRUo4P+1hKay5v+DAhEkJDHjN992JB3Z65jPkNTgG8pXNwEn+1o3hIg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1395,7 +1420,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-kingdom-v1-v0.1.0-beta.1/Kingdom-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-kingdom-v1-v0.1.0-beta.1/Kingdom-0.1.0-beta.1.zip",
       "sha256": "6bd9fd50d614b26ea2e2accea5a8ad069d6207cee6bd5da8d1d8eb24fb9e345f",
-      "signature": "KGz9VuHuK8QjoCEG+PMIVebkUjNdGcij5RpjyRJxD+1lmKB+fU4ymepSlOYMDLCcbJqYXIWiUOmr7OilmWzX9Q==",
+      "signature": "ZK4l8i0VYyYof++SRTzCEH1g/1GQ6WYu9igQF/0dkCpwuvYHFQvIDC8wuHs2PEVGwbMIj64fqQp8UD/F4TT8Lw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1419,7 +1444,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangadex-es-v1-v0.1.0-beta.1/MangaDex-Espa-ol-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangadex-es-v1-v0.1.0-beta.1/MangaDex-Espa-ol-0.1.0-beta.1.zip",
       "sha256": "98cf6f11a04302754060a24c67dd186c24aec59963adfed125818f3f143383a2",
-      "signature": "5k7N+KtVTFkV3IhKvu3JP6fBOOq75YdYow3URt6XcUjQUJjWlX9X3T6suFryjzeqhS+75Bm/2EIUXBLliS+Iug==",
+      "signature": "mHQGTQ7HiGrVl+baY1PCGPTDSc6GTzmmL1qH/Ct2zIMEjW8lSPB9hAkWNMK7aZqrCC7Yg6/vNi8J+1Q149zy/Q==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1444,7 +1469,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-demonicscans-v1-v0.1.0-beta.1/Manga-Demon-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-demonicscans-v1-v0.1.0-beta.1/Manga-Demon-0.1.0-beta.1.zip",
       "sha256": "129d9839d3b3aa125f3378a13e64f1d382f10c56b90e1ed7333c56d5efcad490",
-      "signature": "jrDMD36ZdcoH/foioxGV6Qm2ql11QSlAvGqCjg8adtLPSV68fDm7ON5Y84TJ2xMkOgSwrD8UL3eoZFOpESWssQ==",
+      "signature": "bu+zxI+ZnNbwvjMCB7/4wNMlVGytBOLEWs1uAo+uIgLDE5/ssOS0ED8CcmZKRwfeV5j3zPWfpqXAL6K8EI1V1g==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1469,7 +1494,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangaread-v1-v0.1.0-beta.1/MangaRead-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangaread-v1-v0.1.0-beta.1/MangaRead-0.1.0-beta.1.zip",
       "sha256": "58c21c93e8471c57118835ea89a816a67e4cad9007266ee182b1e6a51dc52f64",
-      "signature": "Y2+vPo3VJUixbpjPq5OyvrhdntZtNarhqVtZC5rT4DG/c3H6QGJKDcI92zaMg5WoKGfj69uUPetidnmNbvr0OA==",
+      "signature": "828CxERsxjGVpT49ZC189qFbMMAnCkMiS42V3OfPAV9pl5hUCXFmprHtHdSZ/g81h6m73MPDU1yL8aXVbW46HA==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1494,7 +1519,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-aquamanga-v1-v0.1.0-beta.1/Aqua-Manga-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-aquamanga-v1-v0.1.0-beta.1/Aqua-Manga-0.1.0-beta.1.zip",
       "sha256": "3ae6aedffe54f593cced3c1ede21a19a1c53b5ec67059d30896dc5a987c8dd0b",
-      "signature": "oOXBcZZ5oRv7tBvshPBeD+bJ52PZVmIYuHwHK9NaWW06SD9EcLpcKw61cFTwTvjwvsasMmsz4XMWwvDI52SawQ==",
+      "signature": "59cUROfPrYnw+OPjVnvvJy1RTi0kFTheQW438/Aw4ltvBpTV/zlddm34t0fGIVUpPeKgnqx7DZYGRxNh0wJGBw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1519,7 +1544,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangasushi-v1-v0.1.0-beta.1/Mangasushi-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangasushi-v1-v0.1.0-beta.1/Mangasushi-0.1.0-beta.1.zip",
       "sha256": "e566f30aa1c46b974784e7ac77e3b072ecdd490bf297cd2eddd7c2b967bf56a4",
-      "signature": "lt1oHkiObuSaGHiDBZ4AY5rX6lVDuMHf8Y2ApMhEyvNNl5qqME1YQh3reSkCAtG6I1+T0xYowT9nXbbcGZ5ZCA==",
+      "signature": "9J8FjGHJE6EkVuHT4aH9X1DdAfWc2ydJaIHYFe2yuAe8nIaOvSsD2o9wE4bziLWje8pX/22GPBKWgu/mPIoKLg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1544,7 +1569,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-manhuaplus-v1-v0.1.0-beta.1/ManhuaPlus-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-manhuaplus-v1-v0.1.0-beta.1/ManhuaPlus-0.1.0-beta.1.zip",
       "sha256": "5ed84bf7e74dcab520cd1f9ff12987c38168cf6a5d3d4add48f6cf3f43c66cda",
-      "signature": "8TKocSdTGBj6s7zkTlNdC5tWGGhU13tGWU1EaffDMgdqjhTk+JQR13FphCh+k9BQUw2aq9fSqnAVEvIfZdeSww==",
+      "signature": "4rO6W4UE1m2UefTX48SaN/yDZPgIC8gm0mLUAAv4/HxfbdOtQBpvAWBqYlIKBwLuFhZ0RvYExa2Nmow/4GOPTg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1569,7 +1594,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-dynasty-scans-v1-v0.1.0-beta.1/Dynasty-Reader-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-dynasty-scans-v1-v0.1.0-beta.1/Dynasty-Reader-0.1.0-beta.1.zip",
       "sha256": "f0b15842c5c98b66c16193090f9a7842a855debd448944cf6ebb88977e8fcfb7",
-      "signature": "s7FD7z+kLuf781ljS6uAYEqTe6R7TtubQP8JxYysziw3IzAifoDevnIn+Haxpbfug33g0pY+7Euzx63cAjpfUg==",
+      "signature": "ZtReOq7hrOnAxewZntrElS8uIp0ZMEVre8/E8riFBHVxU2X5SBrcVqgp/PxbtsSjlw4GVeokd2OmFqDV/zf5Uw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1594,7 +1619,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-readmanga-v1-v0.1.0-beta.1/ReadManga-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-readmanga-v1-v0.1.0-beta.1/ReadManga-0.1.0-beta.1.zip",
       "sha256": "43e04a7167f759eaf421fec7b01bfb8beb36fe408442b008626f9a69c0d648c4",
-      "signature": "rEnYO3Kr43+1NemAcQiEUkkIVLqHW494W/Yup4cARp3VHFAmz8OMfV6pnHxDUTvjKAf/FE3oKWVfiailKhfEeQ==",
+      "signature": "/pPntWwABbDtOIM3HGT0rifkuoWXkOhzJyYXgOHvn8l86kFsTZTLtNIwyRfHmH/526DwU/iaFohtvNwmsHtxfw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1619,7 +1644,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-oriyami-v1-v0.1.0-beta.1/OriYami-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-oriyami-v1-v0.1.0-beta.1/OriYami-0.1.0-beta.1.zip",
       "sha256": "665f7a7f35185f30aff04a253a11e05a65c4a5373af3f9de227ad5fd64e5390b",
-      "signature": "fg49DKyaaAOE+zaTqfcgQ8AHjUc29YYBKakdl1f+zCyxtIGBnlsFYaQjs3yg1mmJMUylLoWSJiv9imaheuiWkw==",
+      "signature": "04pG7kR+lE3O2lzQ6YhkGy09RGkjn4IUeYfBazigRfkdPKIfUkETMXVcGFlJIXQeKmuc+Dn/KqX2uDukU55c7Q==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1644,7 +1669,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mgeko-v1-v0.1.0-beta.1/Mgeko-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mgeko-v1-v0.1.0-beta.1/Mgeko-0.1.0-beta.1.zip",
       "sha256": "dded67ff4ba1592840ce1e23181ad38f21aca7a3cca3e942f0b13bcf287ca81f",
-      "signature": "dCQYUIl+NZJktuf8eh4dKE1wM76nBtzULUsBLROCbITu54RIMY4vxtIdlFjx8FGmGPwpkRnPz7h5VDMyfJ2oTw==",
+      "signature": "nWwmgnu9h4edQVZqKe1jaBNyM36SeC5RcGU9yTSUgNzJIZ+5IaJXApeo6kZgsau0IQnvfh4mVF9TCK5wT9vohQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1669,7 +1694,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangafreak-v1-v0.1.0-beta.1/MangaFreak-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangafreak-v1-v0.1.0-beta.1/MangaFreak-0.1.0-beta.1.zip",
       "sha256": "4650b960b43eb8def8189f01e422845bb567f60e6b2d89994878c7130a82805e",
-      "signature": "oo8rwkjeQ751M19jDG3wZa96m3VAH78ltHey1w/JuyBaFII/9/l874DCsXcDEmK46oKjxUCJmv1mMLLel5wbQA==",
+      "signature": "gybWHT8xdMOgT/AVJqxQKsb/Kz+XBarof6aZoOP2InGOXvEk/3OzzQhCIp2X+KvIQEYmPsX7vnckRE7paGskNw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1694,7 +1719,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangamikan-v1-v0.1.0-beta.1/MangaMikan-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangamikan-v1-v0.1.0-beta.1/MangaMikan-0.1.0-beta.1.zip",
       "sha256": "e51a8350af699fdb95c5d052a555c3f1983111ad7ca21cb82f6c0e6c5ef3590b",
-      "signature": "WQdS9cueUj5HKqIshwLHjgoevB5KsUvckvVwtQ8N0hyuiJH4IOQ1U3BQ3vstHR7HH3d613Ka/4SbcVgWP1qRGQ==",
+      "signature": "hUwzFre1YeVc8kdeLA/SBw+T3JTD4SCC1DXrx5Wz9cEMlo/ZokzTpWwRqdVgCmmzN8Ep0z+5TyuCe4U4tkkfiQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1719,7 +1744,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangatown-v1-v0.1.0-beta.1/MangaTown-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangatown-v1-v0.1.0-beta.1/MangaTown-0.1.0-beta.1.zip",
       "sha256": "a40fca22d0a71b37f18a9e065d3f1b2a1510b8630f6ad78c0c60d258909cedbf",
-      "signature": "3TWSF5Gx+TI8EJr5i7q3WsDJnUwrElqCKLj5BgnPRW3kCGepj08m6W8MK+nTwvN8D7CujNpLOW3Bn9++7Vl/AA==",
+      "signature": "sE6QxAJ8XWoqAUmHOcazCyPL/OdISUwmhi5+RF8jqubrArPR3YHK/LuLDjaz8hTMqSkY5GPabfUfHMdUbDUuPw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1744,7 +1769,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangacherri-v1-v0.1.0-beta.1/MangaCherri-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangacherri-v1-v0.1.0-beta.1/MangaCherri-0.1.0-beta.1.zip",
       "sha256": "a106d56d4256a831ae6c671510a1102e853c909c10a204a4df52aba47a46923b",
-      "signature": "36sdwFpy8Sxz+MfCmbwtbD0kuRNNNkuJmHDLrjKMY1d1daHZZ0qPsg6SMG7zyDOuM3NVnL/czROCPa8aXpWZBA==",
+      "signature": "Gq6q6ghgtSsE3BCP3DK7taBVSdpEfdU7b2ySBvcjsDY7+FzAWqQnlapbaeSmdXsE3V4v5lBNrmyLHAaF3aktMg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1769,7 +1794,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangapill-v1-v0.1.0-beta.1/Mangapill-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangapill-v1-v0.1.0-beta.1/Mangapill-0.1.0-beta.1.zip",
       "sha256": "bb11dd6f10180c46a881bb0deff865f96469479039bc8ad5b4dc9ab286806642",
-      "signature": "LIRyAwUbHybjNApCBjDbbHF+u8g+5+8FWYP1pv6yWHvLutZYYJIbJY9QBompMPX0o2Uon+8cO4r7bcEZNhylKQ==",
+      "signature": "eowCSxjNEt4uSbhix00AvJsHuykHSNk5WPUeyIRe7FHA/IrUraFe8VgBLpSdgxbcbr0+e0fxTAfinJuLzoXShQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1794,7 +1819,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-aniverse-v1-v0.1.0-beta.1/Aniverse-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-aniverse-v1-v0.1.0-beta.1/Aniverse-0.1.0-beta.1.zip",
       "sha256": "2984edaedec9351a22ac0c6714f42ca8c5edce223dfb95fe372effa9e83622f0",
-      "signature": "ZZsExAoG+HcaEdXrxqlJp1LF4M34b4P8tv0y16OFXm/ABjSHaBhS1fkMpY9Y00TczHlqjLRnMYIs1Z9q7UT2CA==",
+      "signature": "llZSJ0WJTmV4phNLct9GHAQ+bet4t5TGOSesMnX8BNh/nEQxQRMqEymhRmB5/dczYZwvm2h5WV9KgZ8NR5fxbw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1819,7 +1844,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangaberri-v1-v0.1.0-beta.1/MangaBerri-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangaberri-v1-v0.1.0-beta.1/MangaBerri-0.1.0-beta.1.zip",
       "sha256": "071039622ad2a60b5da8607aaf744cf353f5d9ff9d23761fe1c08ef9f6e0484c",
-      "signature": "cDVVJwez4uRNyu/woa4Z0CmMGHr2HYuFUNczABcRtvXseLNwLQ9p73JIoRZQrVPiFo59jnTrXbORJtiJCeDdzA==",
+      "signature": "zAt6SmYB4zx0PEG095HxWhLGtUdxNYACkvBzWwFFRWjLUMdxL7dfXOpva/hbE8kA+UKWsKiRhHLL7qWMQmSyPw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1844,7 +1869,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangak-v1-v0.1.0-beta.1/MangaK-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangak-v1-v0.1.0-beta.1/MangaK-0.1.0-beta.1.zip",
       "sha256": "5ab2bc7b6538c9fa64067de753c76c368a12f9af58fc8e6b6c91f6a2b5031db1",
-      "signature": "cls6mpH/XP/W+NbReOSuYc1Pdfr/+/WYnZdKtzuGoCEGp2bm61NfyB5Mmc+uQqkoORvRlNte0pLdCgI0bxQmRQ==",
+      "signature": "LF/tpyCFPBucaIGibH0uOD3FPCRG+zwt/VkXZkj6/v+V45mfBwwe2eGfC4pObLSDiem6O9/WR26oxtWK8VU9CQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1869,7 +1894,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangade-v1-v0.1.0-beta.1/MangaDE-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangade-v1-v0.1.0-beta.1/MangaDE-0.1.0-beta.1.zip",
       "sha256": "94ca26acdc15ef1ae1ed48ba8b11528c5ff2d8f4f0055eb79ae94514f5fd5caa",
-      "signature": "+l/lir+pWXsjHip+PukT2WppZ1hRIw7EPqqvKCBMgqmCn62eIufOwUwDRR93H+sX2XZbeASTeQxHymInqfc5/Q==",
+      "signature": "s5jArII8Ej3RjdGpn9/sKnLUiMaic701lBqA2K8DizQhYf4LymOBJ58S72GhjGElk60P5QWBBQHReI75o9J76A==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1894,7 +1919,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-manhuabuddy-v1-v0.1.0-beta.1/ManhuaBuddy-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-manhuabuddy-v1-v0.1.0-beta.1/ManhuaBuddy-0.1.0-beta.1.zip",
       "sha256": "e31da4525912d8b89b7b69aad9fc875e2008d60258121a35d5177e8acd7e60ff",
-      "signature": "YfuXLC2JljqU2DgPFsRTFWTR2oxEkWg5h6yc7Xx2wG3+QCEGMa/4ezSSvUK1jxZymF58f+1XRK+0Gn6k3TnyzA==",
+      "signature": "E8KQ7JLlH6ceTVerKkIzPik5xPwnvjwNZsk+6VxS5Xs4dx7z+mHzB5xF673ECBwRo2Bpp2vG8/j0yiPf5SF2Qw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1919,7 +1944,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangadoom-v1-v0.1.1-beta.1/MangaDoom-0.1.1-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangadoom-v1-v0.1.1-beta.1/MangaDoom-0.1.1-beta.1.zip",
       "sha256": "810df1bab0e63a91cc881dbfd843998071923deb5d3ca1d4b1967450d806bbed",
-      "signature": "3R71PydPPL9Rq6FgfhpyXkQrV1UXrJGR/83aRHsPIpNGkDFCpxyEEQ8PhwKtM0A4OnhaxzeNYb71HR7ER38I6A==",
+      "signature": "oaeMLuMCno2El+N4A+Y0mqvUkWGqHP+2rN12tUZ+vgUv2DuBsEQr/8wLE9VVita5SDckku3Rb1+4drTQXY8ChA==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.1-beta.1: The home page and browse feeds load quickly again.",
@@ -1945,7 +1970,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-fanfox-v1-v0.1.0-beta.1/Mangafox-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-fanfox-v1-v0.1.0-beta.1/Mangafox-0.1.0-beta.1.zip",
       "sha256": "fd59dd7467cef65e4175c6ee26ae917b9a6f8c5194fc268ababd3fac42972b18",
-      "signature": "zGn4777YwfDyqhhp3ZZNM9Jmv6sRfsVqtstHptmz5YzHE7bWtyXo2qWNDcJOpH2+zMFPt/wVj2TKjw/KOA+hJw==",
+      "signature": "LRsQw223sFGhfsX/RX8W7xrK976ib0jNyn+j/IYxUaaA2S+oRUNzyDV1AU2SHoPc8gDBkIBpvcK4mvVIOdYLlw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1970,7 +1995,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-webtoons-v1-v0.1.0-beta.1/WEBTOON-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-webtoons-v1-v0.1.0-beta.1/WEBTOON-0.1.0-beta.1.zip",
       "sha256": "50c581c56c6832d44cfd461b372d1d93a9f07f648c38163bde50bde3fc94126f",
-      "signature": "JYH9jlJYKvGGy+EEllywdbI8jT+8Vyi/KKL5iyzCwafQ8zp4k7vfyE9D//mRPwe+6RowLEzYfI9hlXwu9yR37w==",
+      "signature": "+LSxnRtR6hR8nKWHIOP7u/Gf0C+PCh511/PCcUtsiIy02LNgPavfgt9OR6K0M9PP0FB1h3Y+CFWtAlzhpfkcag==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -1995,7 +2020,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangahere-v1-v0.1.0-beta.1/MangaHere-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangahere-v1-v0.1.0-beta.1/MangaHere-0.1.0-beta.1.zip",
       "sha256": "05d4c5043c392546a3b1fe71eec79a97893d0d03b4b12eaac4c2a8b496f8bfa3",
-      "signature": "uBllL6bihnKhDfEi4hzb71figOuBy546E9hcAiD9kD2JptbvJ5FpVhdKFggjA+RlNasmAHVmW8sJ7I99FquMZg==",
+      "signature": "LKSzDLY/+keSd949zKjH5iZ0z7/K4L4/Dx2D8iKOOZvnDMGcv/JjxQQK9QT4Hf0eB7P5q+BFvI8mwXAnPHQsMw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -2020,7 +2045,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-sushiscan-v1-v0.1.0-beta.1/SushiScan-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-sushiscan-v1-v0.1.0-beta.1/SushiScan-0.1.0-beta.1.zip",
       "sha256": "f2d4493151b1e929887aa5f801010cb8dee1046085d7ca65b88ade896c1cb794",
-      "signature": "gyF8DbuYELHbSOUylfo0IMKzru5fzKHGfW2o0Vee55j6f4AXQnjSjrk7ICHhW3ci4d8kqOy6ECzcvIzZFe6hhw==",
+      "signature": "zBdi7ZVDqKsckPvyEXhY9iCd12edPOWR+3PrJGXAsT1xjejyXYjximi0v94vEELWmSUQgQqRZNn03dNeKpU4/g==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -2045,7 +2070,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-lnori-v1-v0.1.0-beta.1/Lnori-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-lnori-v1-v0.1.0-beta.1/Lnori-0.1.0-beta.1.zip",
       "sha256": "ee8fab6d6f2f52918c705dfecaef3e14319b338a01c3df92533219048a1d0cfb",
-      "signature": "Cr64JcYqACZ7unqdi2AD3PxdfIu9FWh34agUM2lOl6Q4YIw39XezsYTGsIVPGuyh0TLg2avhJQpYMCSM5X82Xw==",
+      "signature": "WKR+Iuz/NUrHGkGt7G/VuRR3RweXdf6mWX1aFiI9zKkBEhlD9zkkl0jezOMd2j9LqDU/0aETcZ39w8kekYQoTA==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and text."
@@ -2070,7 +2095,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-wikisource-v1-v0.1.0-beta.1/Wikisource-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-wikisource-v1-v0.1.0-beta.1/Wikisource-0.1.0-beta.1.zip",
       "sha256": "30e42ee7a9ecf2639796f28a1a0a4ee9f79c154f9297ed5d7370a4f1a11a5c91",
-      "signature": "+m72mKcOepFvOu1J4ToKN5s9RDSAzRprKSma9R6AZwTebpAwrME9Idn7H/Ez7uHxAeOg97XqYULNwVYVpmicQA==",
+      "signature": "wAr/mVk1Y68LE4LQ0Ko7qeSilLR0Xaj+yuwkRhB8uPMt20CtRJR0QTt0uijIeLEx+gR5pA8DBvXZV6/iHzUYKQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and text."
@@ -2095,7 +2120,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-wikibooks-v1-v0.1.0-beta.1/Wikibooks-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-wikibooks-v1-v0.1.0-beta.1/Wikibooks-0.1.0-beta.1.zip",
       "sha256": "8ddcf7d98d4d71d6cf98d00b803564d8f5c82668580d83d6cb564fe941352fb7",
-      "signature": "ykcTBpG9SnmqMVp2y5qOiki9FYO45L/xs2/ClVz/FuAuE794uOQVyM8/yEpXPk9QuIBVTRXrfNVv8LCHN7pcLQ==",
+      "signature": "YgHrhtCQVFxxs0in+q1svAqz8apaRLQJGM9DrQY8KBDWYCBGO3oTF/ZbUO2m0X47YPyUDV9K5bJuAKUA3Maoww==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and text."
@@ -2120,7 +2145,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-novelcool-v1-v0.1.0-beta.1/NovelCool-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-novelcool-v1-v0.1.0-beta.1/NovelCool-0.1.0-beta.1.zip",
       "sha256": "f8674330481a5e06b5773873b1f80607a3c48792ebf9d5b3b2e8de8f75e0ccc7",
-      "signature": "WEPSmPtrhsburUt140D+Rh2/g1JMwJez9/F7P2huUT3fS7d7URLkfbIbCqPwt2A216O8GbtaIQ+XsEFCueaETw==",
+      "signature": "GMbsT5MDXFcXyaxFJgAtodThsBRSY/1tqZknPFp8Vrs2FNrh/uUrkQu4RME+gZDSZE8XN4+y17AuLmCoFbm/CQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and text."
@@ -2145,7 +2170,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-readnovelfull-v1-v0.1.1-beta.1/ReadNovelFull-0.1.1-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-readnovelfull-v1-v0.1.1-beta.1/ReadNovelFull-0.1.1-beta.1.zip",
       "sha256": "e78e4e14daf8781a10955bd072fea4a6d7c5662391860591f23692cc4931237e",
-      "signature": "bJeLlchD7nZCcA2HyrA9BLJeasGD1N8nhC3R/oAYQDXcbLtK2wcU4Udxl/mw0UDsqUAKiASoD8Vw45gIjMYhiQ==",
+      "signature": "97CMNqfbgxIZ4VAPVaQ1x1rSNZJv5HtuxJrUvsJKSOkBx9Y2nroh4W6zpTofLtMU2EiYAWyTVcs5nbQ4gV8IzQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.1-beta.1: The home page now loads fast enough to show the Popular and Latest lists.",
@@ -2171,7 +2196,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-scp-wiki-v1-v0.1.0-beta.1/SCP-Foundation-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-scp-wiki-v1-v0.1.0-beta.1/SCP-Foundation-0.1.0-beta.1.zip",
       "sha256": "ed22c05f510e8eb9f2abd7c2dd4d6af8d82201d3e4002a633c189586eebea9ee",
-      "signature": "6Z/izSBEUVQIZc4uOpzhyKjevY3DyBfyBThpnt8PsYgetY97zLlzUdxhrVnDYrbwi70L5ZTrjDIf/nLiVu7lIA==",
+      "signature": "B8bv7pLcomQGLPMMZF6JDClqh8K/ldcTvY/OA/lDMi/Pry/4IU8QjxouS7958qUrrkjjKoPuGS9Iiruz71FpeA==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and text."
@@ -2196,7 +2221,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-internet-archive-v1-v0.1.0-beta.1/Internet-Archive-Scans-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-internet-archive-v1-v0.1.0-beta.1/Internet-Archive-Scans-0.1.0-beta.1.zip",
       "sha256": "bf61934f9dcd66eaabd62dbb8324e5fc4601657aa150d0fdb2c042ff4d0cfe17",
-      "signature": "vIbcpiL6Xgqyg2NjLsWO0MwziYLYDDi/722pl5JP2kt05ugeSoqYmX97tjGfkiuC0rjnj1+bRxmZaPfS9NyB5w==",
+      "signature": "2AxhWxSkKgy9Uv4L1Erqh0/WOIP23pLwoYvhc1mNgtEoMjVxi1Zg2ZovCkmgHiVhu4pSVB3il4vkFw/1WV5WFw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -2221,7 +2246,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-grabber-zone-v1-v0.1.0-beta.1/Grabber-Zone-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-grabber-zone-v1-v0.1.0-beta.1/Grabber-Zone-0.1.0-beta.1.zip",
       "sha256": "bb21b7bd24c107776d80481671f16cf89f34672b7abaef84a519e72a396e94eb",
-      "signature": "n3HbuUtqThV7j/YBAIbuXD8Ba/ivgRZ7kHpLTBpbDDRq48TsYoG2sZfvfropIQIKR7eHqC/JQw8ReQF72WL/DA==",
+      "signature": "HLr9b2LmLYygnbmG7Sv0pwfTGA11zTFkhOeZnWv/euQsEpN6pqJatApjioJ+tBVEspN8NB2DRnBeenNLG99c6Q==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
@@ -2246,7 +2271,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-internet-archive-text-v1-v0.1.0-beta.1/Internet-Archive-Text-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-internet-archive-text-v1-v0.1.0-beta.1/Internet-Archive-Text-0.1.0-beta.1.zip",
       "sha256": "aabd47d7d1032dd9a912d8769b7caad105560fc86fbdf24f9fc8a4f24d621fa7",
-      "signature": "LKGEKTUQlUIxdTVvxcgyG2AJSVd0o3pPiCuXl/+FDYN3qsvG9ch4LDcis0kEshsPhSf7oSpz69FZiczUBlDwJw==",
+      "signature": "06kywHq0VAAPrKx37uDpCpzO+Z5QqbsAhBOBtlp+B2Po4rer2n2eb5wEoCt6bUKCzrEUf91dkqtTksyu24W1/Q==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and text."
@@ -2271,7 +2296,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mangaworld-v1-v1.0.1/MangaWorld-1.0.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-mangaworld-v1-v1.0.1/MangaWorld-1.0.1.zip",
       "sha256": "cc475caabb9b889528e9a551b2351e6305f83516acbe1f9224a39e1875e3b23c",
-      "signature": "WSczcfexkiBmRWMyo9Gs1ukrmV/x1UlhstxPTF86eV2m3zOyXDBKAhz/OPCl3Tiu/7Uv+OxhvUJvzRE9xvC30Q==",
+      "signature": "LwgxrboEbexfaTXNR7323SlOSIeDDvptPQ02AsbhOty/TFPNSirEOnI1yXLzdAh/mvWFaS+I13nVIxloaBTSqQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.1: Fixed after the site moved to a new address and changed its layout. Search, chapters and pages work again."
@@ -2296,7 +2321,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-yskcomics-v1-v1.0.1/YSK-Comics-1.0.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-yskcomics-v1-v1.0.1/YSK-Comics-1.0.1.zip",
       "sha256": "1852d4a05e70d6d8e1a43d7c7d52ea13e6d56c7304814826a985b7f620f66883",
-      "signature": "6X6dBaHhGDQ0T5TO7yOCdxqYVVoJBncar2bl5UbyXFfo381dHK42DIsbuwVraKnSeVNZsxno//4phKcYNpuZIQ==",
+      "signature": "A2xSDuSFdvP/CaiIL2mWVbppFHoSVrssd96WR09c6Oksbu/P2LiIWVlOD4VA+vkIvqRXz0OE+CwMLwueLAjdNQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.1: Very short searches no longer show an error."
@@ -2321,7 +2346,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-onepiece-manga-online-v1-v0.1.0-beta.1/One-Piece-Manga-Online-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-onepiece-manga-online-v1-v0.1.0-beta.1/One-Piece-Manga-Online-0.1.0-beta.1.zip",
       "sha256": "897c571b8f35c799c81892f5ce035876b99f35fcc26a73ce55dd7a63587b3d16",
-      "signature": "u2wY76/RaWWoEK0iDNfz9aBOGXtry8oOwCrUIu2ckc13MWU9oDiBsGrwLS9U9Z9UzlxX/FeaNu3goh5/+sSDdw==",
+      "signature": "8Y3CqGisuXpJCdamIKhFQSpilg1+5ubP5QnU5ydRi4lKB+ZNoZVWOfX6RS6oEH5H9hjoHTnMuARseGIpCY3EbQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: Read One Piece chapters from the One Piece Manga Online source."
@@ -2346,7 +2371,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-sakamoto-days-v1-v0.1.0-beta.1/Sakamoto-Days-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-sakamoto-days-v1-v0.1.0-beta.1/Sakamoto-Days-0.1.0-beta.1.zip",
       "sha256": "d4d50f0f4c95af2a3fe044effa163a0e2b1113edd8d4f6f8ee765e18fbb50640",
-      "signature": "T460Qje625FpocY/o7ED8rpgq2/MKRvUms575zkp49QDk8dAzGrjX7RxorhEEh8AJ+wv9gxCHLrCEypLaOEAaw==",
+      "signature": "cm9SeNJu59FNcis4OfkXAHnZ4rHbHyjkQ4z+/BaNyKOjHWFtIhUgXqZcVhqgUJ5fdoH4pomG2IBxEzybZttLEw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: Read Sakamoto Days chapters."
@@ -2370,7 +2395,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-chikari-v1-v0.1.0-beta.1/Chikari-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-chikari-v1-v0.1.0-beta.1/Chikari-0.1.0-beta.1.zip",
       "sha256": "8559a645fd4ea8a6e987efe453c978b567c327b010cc5de4dc08ff45b35d1efe",
-      "signature": "3XyH0UkZ19nYJgdVM4/O+CYFXDNhYkq+vPimyhxLAnGOZpSLWA/NDImW5HrY48mhABYvALJSVs4XfboCKgYFZw==",
+      "signature": "v25XV2ATGlzaUXw5NPbpqsEPjpd7jmaAGSmaoWk9fc9IvyJc261CwIdAhVOPQ/CIZERbBxQXSTagvaFhbDn1yQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: Browse and read manga, manhwa and manhua from Chikari (non-adult only)."
@@ -2395,7 +2420,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-comicfury-v1-v0.1.0-beta.1/Comic-Fury-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-comicfury-v1-v0.1.0-beta.1/Comic-Fury-0.1.0-beta.1.zip",
       "sha256": "cc20c9e57b2ee8bfc44c291dd1c6e1652d33794154f0b79a4dc4c709eebacca9",
-      "signature": "FYIQQcIXystIsl7efwGgbD904oslfgr+rg7gJsIc4Prnw5QCjitjUCFM1CMcBSeY93+5rPRQrcGp9JcP+LxXcQ==",
+      "signature": "vQAbDb0BVu9IPLa36qfnnlJ0lAGJRWsjJSndunfk6J3I8g8FuqE59GjdB+hszDHvEABUxE5GCeymiDbfHvDanw==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: Read webcomics hosted on Comic Fury."
@@ -2420,7 +2445,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-anime-sama-scans-v1-v0.1.0-beta.1/Anime-Sama-Scans-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-anime-sama-scans-v1-v0.1.0-beta.1/Anime-Sama-Scans-0.1.0-beta.1.zip",
       "sha256": "87877a3e1e74a1ed7e302087a878223faab17815ebd9ae78984cf9cdf095ecc0",
-      "signature": "0uyS+15PAn3cL7w62yRGBB5eQql8oOIz0bkCiDDNctqLaPiS9DA5QO/EanEcIJwYsdum1zIe1vy6TMRNdaZzTQ==",
+      "signature": "LHMSXf/H36F77hKGpuCXBxBmeWNp8nwMB+0ZQImekuWkg4VOs8vxDCJiyI53/qXHrfILZkR2L0GDR5cW5VS2dQ==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: Read French manga scans from Anime-Sama (separate from the Anime-Sama video module)."
@@ -2445,7 +2470,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-inkora-v1-v0.1.0-beta.1/Inkora-0.1.0-beta.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-inkora-v1-v0.1.0-beta.1/Inkora-0.1.0-beta.1.zip",
       "sha256": "c925d2682113dda7dd55a547f316318ba37e393bc5ac685670f9aab2d52d9c11",
-      "signature": "h+ButVE98j5ZHYo3bY6iBr4UMq4nk0byrDJ/9pwmVzQLjkhLvITAV59By0KIRu6YJymgK1LB4W+S7fMFm/AQug==",
+      "signature": "A7krGuyndsFPHCn5lKshk6Bu8QVoKcgwhG7mG1lO/vH+/r/vMbs5evsv4yFNrDwB5Gmq3E2912Vxj0nDO/78kg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "0.1.0-beta.1: Read manhwa through Inkora (aggregator of other scan sites)."
@@ -2470,7 +2495,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-haikyuu-v1-v1.0.1/Haikyuu-1.0.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-haikyuu-v1-v1.0.1/Haikyuu-1.0.1.zip",
       "sha256": "b8e0ab09cfb69aa8026002b25f315400c5a642be3ae1510af35ea9ecf558afd6",
-      "signature": "2rIcDPKbN6XqNsRUCNkX03IWkCXI2diCj/6mZWKThQ2eywnlEuS8z9gmjn03/94S49sgxm5Txm6hKd9n6S0ljg==",
+      "signature": "47xsO59TmeRd1EznvSZaJiyrkvLc2WgE27Hf8wQQg2+t1MAFbunjgyK914Q3AHU7WKjiXIvTZ5OVGYeT4WmpbA==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.1: Updated Haikyuu to the latest source version."
@@ -2495,7 +2520,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-beginning-after-the-end-v1-v1.0.1/The-Beginning-After-The-End-1.0.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-beginning-after-the-end-v1-v1.0.1/The-Beginning-After-The-End-1.0.1.zip",
       "sha256": "c8e38778729b00c9e337856c37345f572a57b9646293e64abad194f0b91e0974",
-      "signature": "r6JcKwm4RCsnahaBHNAyf7pYW7P3yOvlppV9Deu04uFen38qIghmtHywc6IYM+5iUrxwm18TKaLxiLwaSslNeQ==",
+      "signature": "XCxPBvZ5x2dZhLBmRtZckZCwtGX/l5tlq2Fsaf9G9PqTiZZJZwkG8XdTk1T0Ko1Hpua455fuiX+Su1L/yU5Zew==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.1: Updated The Beginning After The End to the latest source version."
@@ -2520,7 +2545,7 @@
       "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-poseidon-scans-v1-v1.0.1/Poseidon-Scans-1.0.1.zip",
       "packagePath": "/kas021/Synthetiq-Modules/releases/download/module-poseidon-scans-v1-v1.0.1/Poseidon-Scans-1.0.1.zip",
       "sha256": "ff60b90acae7109b5e52661c1a68889e32a787b39f8e17cfa2bbdd1fe6785154",
-      "signature": "Gk1lEL5uyasZLMiUFFaf+r2oo18YNgkZMSiuRgpmVThN2+F4D4bvGB5Yy2HRO9My+PSZWFtBueEWNIKI0G/jXQ==",
+      "signature": "XTrYXK8dgGAyKU8/gEgxTrLGM961NpRaZtPGPyuDO0P0yJ9Zkk3hLZSPNhZwA6Ckqfziyn3bccehzYE/ifV+pg==",
       "publishedAtMs": 1784986932868,
       "changelog": [
         "1.0.1: Updated Poseidon Scans to the latest source version."
@@ -2538,7 +2563,7 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "defaultModulesSignature": "ywLr2/yEjKZCSuC+iu9Ba51he9xHknSGf/+P1sH46CBw6gV+TTGRYMROlV9LEFKahGC02VVbNWUBUQksYUsjVQ==",
+  "defaultModulesSignature": "7Z+XHEMJjfCRyYoFjCW9V8FfMKPd3dLrHV/zYf7H7yMn4MrNYd7te5AOCZ/3eqL7UBcTuV/S7m2Jlh5ZhjyCtQ==",
   "metadataProviders": [
     {
       "providerID": "synthetiq-anime-broadcast-calendar",
@@ -2547,8 +2572,8 @@
       "kind": "calendar",
       "endpoint": "https://one.synthetiq.uk/player/metadata/v1/calendar",
       "config": {},
-      "signature": "F1lOD/da4bfvb77avbfB719BUFZMOC+6zsnnCVjVdJYSMVJLeN3OSZFwjEsEYqIQGDACJR71mhUj1uzcC055og=="
+      "signature": "hmxHgce8KO4jMSqA2VhTyedpk4Xhj2M6dZkW3e6cC/2n8BQH5vgk+BXXTbScBNUaHSw3kdTzQz0PVJSMPoo3Aw=="
     }
   ],
-  "signature": "lD+LnBS6wVplDh7ZPH1fSxX0KcTzecsHZqg9Ttb7bbngrYXqt4rpsrX/CJbD9srnOzTmj8V7V3E56s7ndhbIgA=="
+  "signature": "esESJDgLXd14nsOhCgWPSSnLZoAWSNJ5YjcJkR1mneAPUktbelbTHW7GM+9zthgVLTZYSjCpeNM7Eps3WCdTqQ=="
 }
