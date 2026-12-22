@@ -1,4 +1,4 @@
-e860e59490772f5e8d6656ed76d286822a135e960ca1178a54fdfcdd565de2f4  bundles/Synthetiq-Module-Bundle-186.zip
+dcf90f41de2777a4d7cf026e02a78c1a9f12a650fb26874abaab86aa5c234254  bundles/Synthetiq-Module-Bundle-187.zip
 e3b05fc13f9e2f3165e7f27ada057435ba90b8b18a7cce19d10ec41f5d88cfb1  modules/Synthetiq-Anime-1.0.5-beta.11.zip
 610a8080412992e659b61950883da126ea2fc632dff5b46a4c930e98ee54064a  modules/Synthetiq-Flux-1.0.3-beta.15.zip
 074814e054189b619dbf15bf4928caa17a85939fcd4b82e92ec56640a0a06a0a  modules/AniPM-0.1.0-beta.11.zip
@@ -29,7 +29,6 @@ be79e89310c221091d52c7cc7aaf15ba5aeda2a7b87a74fe9ea66d45901be857  modules/Mugiwa
 89e60683ea360e9fa4f3df8430f59d88eb008d5ad25e8529e20a04163745505c  modules/JustAnime-1.0.2.zip
 08003bd8e9c6847a154a93b325ba50fbb096a289c13a18c352daa807091170e2  modules/StreamingUnity-1.0.5-beta.4.zip
 66afbc8fea12e05663b38413d1e9ce1250ef4119f682938f1cbd10824197df30  modules/MangaKatana-1.0.2.zip
-5045164c8fbe922533899715de5145eb9857256d02c1afd24278d95c9b179a5e  modules/MGRead-LikeManga-1.0.1.zip
 fa26df19a047a5253cdaee76cd6aeba701a4e2cebbc601776654b7b379a0029c  modules/ColorizedManga-1.0.0-beta.1.zip
 3a28b4175a7030105490930820720fde63f9a49fffe1013cbc51d33c74668a2c  modules/Anime4up-1.0.0-beta.10.zip
 0b60922159511af488369ada9b03348ea23f6063beece170d5019c749405e009  modules/Movy-0.1.0-beta.8.zip
@@ -67,7 +66,7 @@ bb11dd6f10180c46a881bb0deff865f96469479039bc8ad5b4dc9ab286806642  modules/Mangap
 5ab2bc7b6538c9fa64067de753c76c368a12f9af58fc8e6b6c91f6a2b5031db1  modules/MangaK-0.1.0-beta.1.zip
 94ca26acdc15ef1ae1ed48ba8b11528c5ff2d8f4f0055eb79ae94514f5fd5caa  modules/MangaDE-0.1.0-beta.1.zip
 e31da4525912d8b89b7b69aad9fc875e2008d60258121a35d5177e8acd7e60ff  modules/ManhuaBuddy-0.1.0-beta.1.zip
-a1a9929a4d8bbb1a10210c27ae844490e06571de2ec68a80e99b38fc6a67e0cf  modules/MangaDoom-0.1.0-beta.1.zip
+810df1bab0e63a91cc881dbfd843998071923deb5d3ca1d4b1967450d806bbed  modules/MangaDoom-0.1.1-beta.1.zip
 fd59dd7467cef65e4175c6ee26ae917b9a6f8c5194fc268ababd3fac42972b18  modules/Mangafox-0.1.0-beta.1.zip
 50c581c56c6832d44cfd461b372d1d93a9f07f648c38163bde50bde3fc94126f  modules/WEBTOON-0.1.0-beta.1.zip
 05d4c5043c392546a3b1fe71eec79a97893d0d03b4b12eaac4c2a8b496f8bfa3  modules/MangaHere-0.1.0-beta.1.zip
@@ -76,10 +75,19 @@ ee8fab6d6f2f52918c705dfecaef3e14319b338a01c3df92533219048a1d0cfb  modules/Lnori-
 30e42ee7a9ecf2639796f28a1a0a4ee9f79c154f9297ed5d7370a4f1a11a5c91  modules/Wikisource-0.1.0-beta.1.zip
 8ddcf7d98d4d71d6cf98d00b803564d8f5c82668580d83d6cb564fe941352fb7  modules/Wikibooks-0.1.0-beta.1.zip
 f8674330481a5e06b5773873b1f80607a3c48792ebf9d5b3b2e8de8f75e0ccc7  modules/NovelCool-0.1.0-beta.1.zip
-a1783dbb9c934118390242291157332407ee642cdec5bc78ac8b8ef9f5c3b818  modules/ReadNovelFull-0.1.0-beta.1.zip
+e78e4e14daf8781a10955bd072fea4a6d7c5662391860591f23692cc4931237e  modules/ReadNovelFull-0.1.1-beta.1.zip
 ed22c05f510e8eb9f2abd7c2dd4d6af8d82201d3e4002a633c189586eebea9ee  modules/SCP-Foundation-0.1.0-beta.1.zip
 bf61934f9dcd66eaabd62dbb8324e5fc4601657aa150d0fdb2c042ff4d0cfe17  modules/Internet-Archive-Scans-0.1.0-beta.1.zip
 bb21b7bd24c107776d80481671f16cf89f34672b7abaef84a519e72a396e94eb  modules/Grabber-Zone-0.1.0-beta.1.zip
 aabd47d7d1032dd9a912d8769b7caad105560fc86fbdf24f9fc8a4f24d621fa7  modules/Internet-Archive-Text-0.1.0-beta.1.zip
 cc475caabb9b889528e9a551b2351e6305f83516acbe1f9224a39e1875e3b23c  modules/MangaWorld-1.0.1.zip
 1852d4a05e70d6d8e1a43d7c7d52ea13e6d56c7304814826a985b7f620f66883  modules/YSK-Comics-1.0.1.zip
+897c571b8f35c799c81892f5ce035876b99f35fcc26a73ce55dd7a63587b3d16  modules/One-Piece-Manga-Online-0.1.0-beta.1.zip
+d4d50f0f4c95af2a3fe044effa163a0e2b1113edd8d4f6f8ee765e18fbb50640  modules/Sakamoto-Days-0.1.0-beta.1.zip
+8559a645fd4ea8a6e987efe453c978b567c327b010cc5de4dc08ff45b35d1efe  modules/Chikari-0.1.0-beta.1.zip
+cc20c9e57b2ee8bfc44c291dd1c6e1652d33794154f0b79a4dc4c709eebacca9  modules/Comic-Fury-0.1.0-beta.1.zip
+87877a3e1e74a1ed7e302087a878223faab17815ebd9ae78984cf9cdf095ecc0  modules/Anime-Sama-Scans-0.1.0-beta.1.zip
+c925d2682113dda7dd55a547f316318ba37e393bc5ac685670f9aab2d52d9c11  modules/Inkora-0.1.0-beta.1.zip
+b8e0ab09cfb69aa8026002b25f315400c5a642be3ae1510af35ea9ecf558afd6  modules/Haikyuu-1.0.1.zip
+c8e38778729b00c9e337856c37345f572a57b9646293e64abad194f0b91e0974  modules/The-Beginning-After-The-End-1.0.1.zip
+ff60b90acae7109b5e52661c1a68889e32a787b39f8e17cfa2bbdd1fe6785154  modules/Poseidon-Scans-1.0.1.zip
