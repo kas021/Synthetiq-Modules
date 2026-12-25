@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 191,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-191.zip",
+  "bundleVersion": 192,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-192.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -391,7 +391,7 @@
       ]
     },
     {
-      "file": "modules/MegaKino-1.1.6-beta.4.zip",
+      "file": "modules/MegaKino-1.1.6-beta.5.zip",
       "presentation": {
         "category": "Movies",
         "purpose": "German Movies & Series",
@@ -400,6 +400,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/megakino.png"
       },
       "changelog": [
+        "1.1.6-beta.5: Fixes films not starting in the TV app. The TV asks for Sub first, and MegaKino only has German dub, so nothing played. It now gives the German video, marked as Dub.",
         "1.1.6-beta.4: Works again after the site moved address (search and playback were broken for everyone). Follows future site moves, tries video hosts at the same time, and skips hosts that send a broken file. Test: 11/12 titles play (0/12 before).",
         "1.1.6-beta.3: Fixes search and playback after the site moved to megakino30; the module now follows future domain moves automatically. German dub played on 6 of 6 test titles.",
         "1.1.6-beta.2: The source moved again (megakino28). The resolver now follows longer redirect chains and probes the next numbered hosts, so further moves are followed automatically. German dub is still never returned for a Sub request.",
