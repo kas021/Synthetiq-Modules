@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 193,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-193.zip",
+  "bundleVersion": 194,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-194.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -276,7 +276,7 @@
       ]
     },
     {
-      "file": "modules/Anime-Sama-1.1.3.zip",
+      "file": "modules/Anime-Sama-1.1.4.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "French Anime",
@@ -284,13 +284,14 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/anime-sama.png"
       },
       "changelog": [
+        "1.1.4: Searches typed with a curly apostrophe now find results.",
         "1.1.3: Works again. The site moved to anime-sama.tv and changed how it loads episodes; the module now follows both. Adds Uqload as a backup server. Test: 40/40 random episodes (VOSTFR and VF) play.",
         "1.1.2: Fixed double-audio playback reports (an extra song under the episode; audio continuing after pause on some titles) - the module now returns exactly one validated route per play so the app cannot start a second concurrent stream over the first; Sibnet MP4 stays primary with ansembed HLS as the per-episode fallback.",
         "1.1.2: Certified before release: S2 runtime quick certification PASS with zero failure codes; release gate all-passed with 3/3 streams on first attempt."
       ]
     },
     {
-      "file": "modules/An1me-1.1.1.zip",
+      "file": "modules/An1me-1.1.2.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "Greek Anime",
@@ -298,6 +299,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/an1me.png?v=20260819-1"
       },
       "changelog": [
+        "1.1.2: Episodes play again instead of a short placeholder clip. Films now open, and very long shows load their full episode list.",
         "1.1.1: Owner-approved public promotion of 1.1.0-beta.4; playback JavaScript unchanged.",
         "Declare title audio availability so Sub-only titles such as Death Note do not offer unavailable Dub; preserve available server alternatives.",
         "Standalone startup probes decoded 9/10 attempted audio modes across 8/10 selected titles.",
@@ -448,7 +450,7 @@
       ]
     },
     {
-      "file": "modules/Atsu-4.0.5.zip",
+      "file": "modules/Atsu-4.0.6.zip",
       "presentation": {
         "category": "Manga",
         "purpose": "Manga",
@@ -457,6 +459,7 @@
         "recommended": true
       },
       "changelog": [
+        "4.0.6: Covers load again.",
         "4.0.5: Metadata-only Photo Recommended visibility and embedded logo fix. Content loading code unchanged.",
         "4.0.4: Fixed app-bridge compatibility (GET requests no longer carry an empty body) and added search pagination.",
         "4.0.4: Cover art now prefers app-decodable WebP variants and all static assets load directly from the CDN host (atsu.moe/static redirect). Chapter pages keep the source's own format.",
@@ -547,7 +550,7 @@
       ]
     },
     {
-      "file": "modules/Mugiwara-1.1.0-beta.5.zip",
+      "file": "modules/Mugiwara-1.1.0-beta.6.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "French Anime",
@@ -555,6 +558,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mugiwara.png"
       },
       "changelog": [
+        "1.1.0-beta.6: Search works again. Repeated filler-free copies of episodes are removed where they are true duplicates.",
         "1.1.0-beta.5: Playback fixed — Sibnet links are now resolved to the final signed video URL on every platform, so episodes that previously spun and never loaded now play.",
         "1.1.0-beta.5: One Piece expanded to its full 1,200+ episode list (was capped at 61), including arcs, specials and alternate cuts.",
         "1.1.0-beta.5: Home banners and poster artwork fixed — featured images no longer fail to load.",
@@ -593,7 +597,7 @@
       ]
     },
     {
-      "file": "modules/StreamingUnity-1.0.5-beta.4.zip",
+      "file": "modules/StreamingUnity-1.0.5-beta.5.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "StreamingUnity Movies & TV",
@@ -601,6 +605,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/streamingunity.png"
       },
       "changelog": [
+        "1.0.5-beta.5: Italian films and series with untagged Italian sound now play. Titles are in Italian and exact matches come first.",
         "1.0.5-beta.4: Subtitles now load. Tracks are delivered as real WebVTT files instead of playlists the player could not read (0 of 100 test tracks loaded before, 100 of 100 now).",
         "1.0.5-beta.3: The site and its old player host are blocked or offline. Search, details, episodes and Home now use a TMDB catalogue; playback uses the VixSrc player and only returns streams with an Italian audio track, labelled Dub (never shown as Sub).",
         "1.0.5-beta.3: 20-title test (12 films + first episode of 8 series; playlist and first media segment must load): 20/20, up from 0/20. Exact-byte Flutter runtime passed for a film and a series. Links saved from the old site may not resolve.",
@@ -686,7 +691,7 @@
       ]
     },
     {
-      "file": "modules/AnimeWorld-1.0.0-beta.1.zip",
+      "file": "modules/AnimeWorld-1.0.0-beta.2.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "Italian Anime",
@@ -694,6 +699,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/animeworld.png"
       },
       "changelog": [
+        "1.0.0-beta.2: Double episodes now line up, so Naruto Shippuden and Bleach open the right episode. Season 2 searches work and missing posters are back.",
         "1.0.0-beta.1: New Italian anime source. SUB ITA (Japanese audio, Italian subtitles) and ITA (Italian dub) are combined into one series and never substituted for each other. English titles are searchable (e.g. Attack on Titan finds L'attacco dei Giganti).",
         "1.0.0-beta.1: Tested on the V9 app runtime: 42/42 sampled sub and dub episodes across 11 series played; spoken language matched the label; 2-minute in-player playback and a full episode download passed."
       ]
@@ -863,7 +869,7 @@
       ]
     },
     {
-      "file": "modules/MangaDex-Espa-ol-0.1.0-beta.1.zip",
+      "file": "modules/MangaDex-Espa-ol-0.1.0-beta.2.zip",
       "presentation": {
         "category": "Manga",
         "purpose": "Manga",
@@ -872,6 +878,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangadex-es.png?v=20261220-1"
       },
       "changelog": [
+        "0.1.0-beta.2: Search puts the closest title with readable chapters first and no longer mixes in adult fan comics.",
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
       ]
     },
@@ -993,7 +1000,7 @@
       ]
     },
     {
-      "file": "modules/MangaFreak-0.1.0-beta.1.zip",
+      "file": "modules/MangaFreak-0.1.0-beta.2.zip",
       "presentation": {
         "category": "Manga",
         "purpose": "Manga",
@@ -1002,6 +1009,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangafreak.png?v=20261220-1"
       },
       "changelog": [
+        "0.1.0-beta.2: Home loads much faster and no longer times out.",
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
       ]
     },
@@ -1019,7 +1027,7 @@
       ]
     },
     {
-      "file": "modules/MangaTown-0.1.0-beta.1.zip",
+      "file": "modules/MangaTown-0.1.0-beta.2.zip",
       "presentation": {
         "category": "Manga",
         "purpose": "Manga",
@@ -1028,6 +1036,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangatown.png?v=20261220-1"
       },
       "changelog": [
+        "0.1.0-beta.2: Home loads much faster and no longer times out.",
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
       ]
     },
@@ -1045,7 +1054,7 @@
       ]
     },
     {
-      "file": "modules/Mangapill-0.1.0-beta.1.zip",
+      "file": "modules/Mangapill-0.1.0-beta.2.zip",
       "presentation": {
         "category": "Manga",
         "purpose": "Manga",
@@ -1054,6 +1063,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangapill.png?v=20261220-1"
       },
       "changelog": [
+        "0.1.0-beta.2: Home loads much faster and no longer times out.",
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
       ]
     },
@@ -1097,7 +1107,7 @@
       ]
     },
     {
-      "file": "modules/MangaDE-0.1.0-beta.1.zip",
+      "file": "modules/MangaDE-0.1.0-beta.2.zip",
       "presentation": {
         "category": "Manga",
         "purpose": "Manga",
@@ -1106,11 +1116,12 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangade.png?v=20261220-1"
       },
       "changelog": [
+        "0.1.0-beta.2: Home loads much faster and no longer times out.",
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
       ]
     },
     {
-      "file": "modules/ManhuaBuddy-0.1.0-beta.1.zip",
+      "file": "modules/ManhuaBuddy-0.1.0-beta.2.zip",
       "presentation": {
         "category": "Manga",
         "purpose": "Manga",
@@ -1119,6 +1130,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/manhuabuddy.png?v=20261220-1"
       },
       "changelog": [
+        "0.1.0-beta.2: Home loads much faster and no longer times out.",
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
       ]
     },
@@ -1137,7 +1149,7 @@
       ]
     },
     {
-      "file": "modules/Mangafox-0.1.0-beta.1.zip",
+      "file": "modules/Mangafox-0.1.0-beta.2.zip",
       "presentation": {
         "category": "Manga",
         "purpose": "Manga",
@@ -1146,6 +1158,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/fanfox.png?v=20261220-1"
       },
       "changelog": [
+        "0.1.0-beta.2: Home loads much faster and no longer times out.",
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
       ]
     },
@@ -1163,7 +1176,7 @@
       ]
     },
     {
-      "file": "modules/MangaHere-0.1.0-beta.1.zip",
+      "file": "modules/MangaHere-0.1.0-beta.2.zip",
       "presentation": {
         "category": "Manga",
         "purpose": "Manga",
@@ -1172,6 +1185,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangahere.png?v=20261220-1"
       },
       "changelog": [
+        "0.1.0-beta.2: Home loads much faster and no longer times out.",
         "0.1.0-beta.1: First beta in Player, brought over from Synthetiq Books. Tested in the app's module engine: search, details, chapters and pages."
       ]
     },
@@ -1307,7 +1321,7 @@
       ]
     },
     {
-      "file": "modules/MangaWorld-1.0.1.zip",
+      "file": "modules/MangaWorld-1.0.2.zip",
       "presentation": {
         "category": "Manga",
         "purpose": "Manga",
@@ -1316,6 +1330,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/mangaworld.png?v=20261220-1"
       },
       "changelog": [
+        "1.0.2: Webtoons now show their chapters.",
         "1.0.1: Fixed after the site moved to a new address and changed its layout. Search, chapters and pages work again."
       ]
     },
@@ -1384,7 +1399,7 @@
       ]
     },
     {
-      "file": "modules/Anime-Sama-Scans-0.1.0-beta.1.zip",
+      "file": "modules/Anime-Sama-Scans-0.1.0-beta.2.zip",
       "presentation": {
         "category": "Manga",
         "purpose": "Manga",
@@ -1393,6 +1408,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/anime-sama.png?v=20261222-1"
       },
       "changelog": [
+        "0.1.0-beta.2: One Piece opens the full black and white scan. Solo Leveling and other webcomics now open.",
         "0.1.0-beta.1: Read French manga scans from Anime-Sama (separate from the Anime-Sama video module)."
       ]
     },
