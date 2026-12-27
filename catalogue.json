@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 196,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-196.zip",
+  "bundleVersion": 197,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-197.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -232,7 +232,7 @@
       ]
     },
     {
-      "file": "modules/X-Stream-1.3.5-beta.6.zip",
+      "file": "modules/X-Stream-1.3.5-beta.7.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -240,6 +240,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/xstream.png"
       },
       "changelog": [
+        "1.3.5-beta.7: Films and series start faster. A second source takes over when the first one is busy.",
         "1.3.5-beta.6: Fixes videos never starting. The module found the video but could not hand it to the app, so every title timed out after 60 seconds. Test in the app's own engine: 8/8 titles start in about 5-11 seconds (0/4 before).",
         "1.3.5-beta.5: English subtitles now come from the source itself instead of a shared daily-limited service (test evenings: 8/28 -> 26/28 titles with working English subtitles). Dead servers removed, backup asked in parallel so slow starts are shorter (90th percentile 20.9 s -> 10.3 s), wrong-episode streams rejected, exact titles first in search. Keeps the 1080p cap from beta.4. 28/28 test titles play.",
         "1.3.5-beta.4: Fixes lag on films, including downloaded ones. Videos now start at 1080p instead of 4K. 4K (H.264 High 5.1, about 17-21 Mbps, about 19 GB per film) stuttered on many phones and TV sticks, even from a finished download. The \"Auto\" option, which downloads as 4K, is also removed when 4K is offered. 1080p, 720p and 480p stay in the menu.",
@@ -651,7 +652,7 @@
       ]
     },
     {
-      "file": "modules/Movy-0.1.0-beta.8.zip",
+      "file": "modules/Movy-0.1.0-beta.9.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -659,6 +660,7 @@
         "language": "Original audio; source subtitles"
       },
       "changelog": [
+        "0.1.0-beta.9: When the main source is busy, films come back sooner.",
         "0.1.0-beta.8: Fixes lag on films, including downloaded ones. 4K and \"Auto\" are no longer offered: 4K (H.264 High 5.1, about 17 Mbps, about 19 GB per film) stuttered on many phones and TV sticks, even from a finished download, and \"Auto\" downloaded as 4K. 1080p (default), 720p and 480p stay in the menu.",
         "0.1.0-beta.8: Tested: 10/10 sample films and series played at 1080p with a middle segment loaded, the module tester scored 100%, and the release gate is ALL_PASSED.",
         "0.1.0-beta.7: More reliable. Skips wrong-length and wrong-episode streams, starts at 1080p instead of 4K (4K is still in the quality menu) so films stop buffering, retries brief server errors, drops three dead servers and adds a backup source for when the main servers fail. 28 test titles: 27/28 and 28/28 playable (was 26/28 and 27/28).",
@@ -778,7 +780,7 @@
       ]
     },
     {
-      "file": "modules/OnlyFlix-0.1.0-beta.1.zip",
+      "file": "modules/OnlyFlix-0.1.0-beta.2.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -786,11 +788,12 @@
         "language": "Original audio"
       },
       "changelog": [
+        "0.1.0-beta.2: Finds more titles, picks sharper copies, refuses cut or wrong films and names the audio language when it is not the original.",
         "0.1.0-beta.1: New films and series source. Films are mostly 1080p and series mostly 720p. English subtitles on some films, few on series. Test: 62 of 64 titles the site carries played first time. Known limits: some episodes have no copy on the site, and its Pulp Fiction copy stops at 65 minutes."
       ]
     },
     {
-      "file": "modules/MyFlixer-0.1.0.zip",
+      "file": "modules/MyFlixer-0.1.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -798,6 +801,7 @@
         "language": "English"
       },
       "changelog": [
+        "0.1.1: Opens the right film or series when several share a name, and long series list every season.",
         "0.1.0: New films and series source with English subtitles on most titles. Usually starts in 2-3 seconds, 480p to 1080p depending on the title. Test: 14/16 well-known titles and 8/8 random picks play. Not every title is available (for example The Office)."
       ]
     },
