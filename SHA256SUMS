@@ -1,4 +1,4 @@
-0cd7b2c7d3db028101da0eefa2bfd2b4432af90a1421898d36806649b35c5012  bundles/Synthetiq-Module-Bundle-196.zip
+7e88eb1846f51d0767261fe1ab08c82a3c8093d20218496f558745c8dbdeaf86  bundles/Synthetiq-Module-Bundle-197.zip
 4541ea5386b76f14635aef99d87104d81ffe74425eaa0246b7b1c1958a37eebb  modules/Synthetiq-Anime-1.0.5-beta.12.zip
 610a8080412992e659b61950883da126ea2fc632dff5b46a4c930e98ee54064a  modules/Synthetiq-Flux-1.0.3-beta.15.zip
 074814e054189b619dbf15bf4928caa17a85939fcd4b82e92ec56640a0a06a0a  modules/AniPM-0.1.0-beta.11.zip
@@ -8,7 +8,7 @@
 0374dcafd676e190fdcda6a05016510c8f3873e1b421bc049bc9eb8814e5b1ac  modules/Drama-Direct-0.1.0-beta.9.zip
 550f6fa13a691b005b0421b4e624e45ed2ab71f912906a7f1b11ba252a37b36a  modules/One-Pace-3.0.7.zip
 48c550e4961f3c142c67c415924cc6cf13eefc281870645d9707c1d62ce53125  modules/AnimeHeaven-4.1.1-beta.1.zip
-41b6559930af5aa22c48cf5dcabea91b0fa13dfd6c4a37af8baa81cea9e71782  modules/X-Stream-1.3.5-beta.6.zip
+ac8c120978e605df1266ac821df47bd1b6f1404370320f5153f6031e6cb2282b  modules/X-Stream-1.3.5-beta.7.zip
 193d0ca3cf6db28e75264a38720faafcfb953c66f1706d2de44955844087a596  modules/Miruro-4.1.3-beta.8.zip
 7d9145d58f86b3d3db42252eee2be8d9df381068e8f74834f1ccccd69f4ef45a  modules/Anime-Sama-1.1.4.zip
 dbe007269f4b7d3ae5a7ed408b7d2962b6b696148fedf3db7121fa0950d5d37a  modules/An1me-1.1.3.zip
@@ -30,7 +30,7 @@ a1e755a9b5be89ebd654d5490927a4cae8268d22b092459ff1ae78977544d5cb  modules/Synthe
 5005daf4f1a0ca9a377451dc2fb3712dc2523c4cc106e9d52b70ac59a47c4e4c  modules/StreamingUnity-1.0.5-beta.5.zip
 66afbc8fea12e05663b38413d1e9ce1250ef4119f682938f1cbd10824197df30  modules/MangaKatana-1.0.2.zip
 fa26df19a047a5253cdaee76cd6aeba701a4e2cebbc601776654b7b379a0029c  modules/ColorizedManga-1.0.0-beta.1.zip
-0b60922159511af488369ada9b03348ea23f6063beece170d5019c749405e009  modules/Movy-0.1.0-beta.8.zip
+4a151d70da8f22e80d0a71ba7f8b7e8db7db22cacb42b476d536ab2b48a03bef  modules/Movy-0.1.0-beta.9.zip
 50fbc201bda4e863aaa2a99c1f21dcc23f6a8304e17ca8068f41c4d5b8ea212e  modules/FRAnime-1.1.0-beta.2.zip
 fc7e4f3cf4524c8b5b733a0b8dda45e980435b2f5c1df102bb51da53cc7c7771  modules/DocumentaryArea-1.0.0-beta.2.zip
 f61fe9dd7a6f2b043ccf800e5159043fa0dd4dd829e4fcc96d89520e84ceffc2  modules/AnimeWorld-1.0.0-beta.2.zip
@@ -39,8 +39,8 @@ f61fe9dd7a6f2b043ccf800e5159043fa0dd4dd829e4fcc96d89520e84ceffc2  modules/AnimeW
 34fc7e1a54aec2686935e681d2e1637ff51fe2ac4690d739510662ee9ac0898c  modules/Public-TV-Live-0.1.0-beta.5.zip
 67e3628ebe4ed0e6dc3f32ad6d713679618b496b7b9774df4deabb577417f179  modules/World-TV-Live-0.1.0-beta.5.zip
 b21a0c2e9b8fbd03aa045e17535507c89bc7f61028d5d188e6d5bbcd683b2ebf  modules/SerienStream-0.2.0-beta.3.zip
-0e5a104492ed7b2a4a9a22f676e89c41d55d92ade32fa18c17e1ceb60dfe3315  modules/OnlyFlix-0.1.0-beta.1.zip
-7937d4e673131943707d84deef9a17b5c72ddc5797fb6ae4019d61970ee55255  modules/MyFlixer-0.1.0.zip
+664e8f005d14735a3e1ec5e02f1449f0771e569ca3b9eb0cd1700fca8e918500  modules/OnlyFlix-0.1.0-beta.2.zip
+3a5d693441659e067e44f8796f44468e385cad6afaec9e9d729f51f903d23a01  modules/MyFlixer-0.1.1.zip
 8b04a0a248dfd270678cc99c164485b4e73d858219668c1b22563b20980725f4  modules/Attack-on-Titan-0.1.0-beta.1.zip
 a17824a9e6379ede7085a48e7bf4858edbbe54a18ce18c24b7af66476e129ae0  modules/Asura-Scans-0.1.0-beta.1.zip
 0d68ee02a735c632ef7eb859e4c4873855362d26fed483a6be48aea752d8b855  modules/Ichi-the-Witch-0.1.0-beta.1.zip
