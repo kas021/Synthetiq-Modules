@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 198,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-198.zip",
+  "bundleVersion": 199,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-199.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -22,7 +22,7 @@
   ],
   "modules": [
     {
-      "file": "modules/Synthetiq-Anime-1.0.5-beta.12.zip",
+      "file": "modules/Synthetiq-Anime-1.0.5-beta.13.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "English Anime",
@@ -38,6 +38,7 @@
         "anigo": 1
       },
       "changelog": [
+        "1.0.5-beta.13: Episodes play again while the main video source is down. Adds a third video route, so an episode still plays when the backup source is busy.",
         "1.0.5-beta.12: The backup video route is faster on phones.",
         "1.0.5-beta.11: Search, home and episode counts keep working when AniList is rate-limited or down. The module falls back to Kitsu (then Jikan) and waits 60 s before retrying AniList after a 429. Playback unchanged. Tester 100%; app runtime pass.",
         "1.0.5-beta.10: Fixes search ranking. AniList treats every alternative title as equal, so searching \"Demon Slayer\" put an unrelated title (Onigiri) first. Results are now re-ranked so main English/romaji titles beat alternative titles, with popularity as a tie-breaker. AniList answers are also remembered for 10 minutes so repeat views spend less of AniList's 30-per-minute allowance. Playback is unchanged.",
