@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 197,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-197.zip",
+  "bundleVersion": 198,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-198.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -229,6 +229,19 @@
         "4.0.5: Decimal and special episode numbers supported, duplicates rejected, numeric ordering preserved",
         "4.0.5: Clear upstream error messages when a title or stream is unavailable instead of silent empty results",
         "Bundle 80 certified release"
+      ]
+    },
+    {
+      "file": "modules/Synthetiq-Movies-2.0.0-beta.1.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV, all sources",
+        "recommended": true,
+        "language": "Original audio; subtitles",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/synthetiq-movies.png?v=20260818-1"
+      },
+      "changelog": [
+        "2.0.0-beta.1: New. One module that asks every film and series source at the same time and plays the best working copy, so small and older shows that one source is missing still play. Keeps working when the main source is busy. Test: 12 of 12 small series and 24 of 24 films and series played on a Mac in the phone and TV engines. Not yet tested on a real phone or TV."
       ]
     },
     {
