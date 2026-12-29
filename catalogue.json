@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 199,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-199.zip",
+  "bundleVersion": 200,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-200.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -430,6 +430,18 @@
         "1.1.5: Verified before release — a movie and a series both play with real video segments, on both app lines (8.5.33 and 9.0.71), release gate ALL_PASSED.",
         "1.1.4: Search fixed — the source moved to a new domain and switched to GET-based search; the module now follows the current host safely and uses the new search format, with pagination. Searching for series and movies works again.",
         "1.1.4: Session hardening against the source's cookie gate and domain rotation — a stale domain can no longer take the whole catalogue down."
+      ]
+    },
+    {
+      "file": "modules/Moflix-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "German Movies & Series",
+        "recommended": false,
+        "language": "German"
+      },
+      "changelog": [
+        "0.1.0-beta.1: New. German-dubbed films and series. Plays from four free hosts and offers each working one as a server. Test: 20 of 35 random titles played (new and popular titles nearly always; older ones often have deleted files on the site itself). Played in the phone and TV engines on a Mac. Not yet tested on a real phone or TV."
       ]
     },
     {
