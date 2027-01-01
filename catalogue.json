@@ -7,8 +7,8 @@
     "video": "anikoto-v4",
     "image": "weebcentral-v2"
   },
-  "bundleVersion": 200,
-  "bundleFile": "bundles/Synthetiq-Module-Bundle-200.zip",
+  "bundleVersion": 201,
+  "bundleFile": "bundles/Synthetiq-Module-Bundle-201.zip",
   "minAppVersion": "9.0.112",
   "metadataProviders": [
     {
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "file": "modules/Synthetiq-Flux-1.0.3-beta.15.zip",
+      "file": "modules/Synthetiq-Flux-1.0.3-beta.16.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "Synthetiq Flux Anime",
@@ -71,6 +71,7 @@
         "anigo": 1
       },
       "changelog": [
+        "1.0.3-beta.16: Episodes play again while the main video source is down. Adds a third video route, so sub and dub still play when the backup source is busy.",
         "1.0.3-beta.15: Search, home and episode counts keep working when AniList is rate-limited or down. The module falls back to Kitsu (then Jikan). Playback unchanged. Tested with AniList forced off: search, home, feeds, details, episodes and 5/5 streams OK; tester 100%; app runtime pass.",
         "1.0.3-beta.14: Fixes a Sub caption track going missing when a source lists a signs-only track before the full dialogue one. Flux treated \"English - Signs & Songs\" and \"English\" as the same track and kept only the first; each track is now kept under its own caption file with its full source label, so AniGo can choose between them. Nothing else changes: search ranking, playback, Dub and the catalogue behave exactly as in beta.13. Limited testing.",
         "1.0.3-beta.13: Fixes search ranking. AniList treats every alternative title as equal, so searching \"Demon Slayer\" put an unrelated title (Onigiri, whose alternative title is \"Demon Slayer\") first. Results are now re-ranked so main English/romaji titles beat alternative titles, with popularity as a tie-breaker. AniList answers are also remembered for 10 minutes so repeat views spend less of AniList's 30-per-minute allowance. Playback is unchanged.",
@@ -233,7 +234,7 @@
       ]
     },
     {
-      "file": "modules/Synthetiq-Movies-2.0.0-beta.1.zip",
+      "file": "modules/Synthetiq-Movies-2.1.0-beta.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV, all sources",
@@ -242,6 +243,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/synthetiq-movies.png?v=20260818-1"
       },
       "changelog": [
+        "2.1.0-beta.1: Fewer random failures: a stalled server no longer holds the others back, servers that failed are asked again, and a slow-starting video is kept instead of dropped. A title no source has now gives up in about half the time.",
         "2.0.0-beta.1: New. One module that asks every film and series source at the same time and plays the best working copy, so small and older shows that one source is missing still play. Keeps working when the main source is busy. Test: 12 of 12 small series and 24 of 24 films and series played on a Mac in the phone and TV engines. Not yet tested on a real phone or TV."
       ]
     },
@@ -609,24 +611,6 @@
         "1.0.2: Featured hero carousel and continuous endless scrolling across all discovery feeds",
         "1.0.1: Fixed homepage discovery & search JSON decoding on mobile Flutter runtime",
         "1.0.0: Official Mugiwara French anime streaming catalogue (VOSTFR / VF)"
-      ]
-    },
-    {
-      "file": "modules/JustAnime-1.0.2.zip",
-      "presentation": {
-        "category": "Anime",
-        "purpose": "English Anime (SUB / DUB)",
-        "language": "English Sub/Dub",
-        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/justanime.png"
-      },
-      "changelog": [
-        "1.0.2: Search now uses the site's full search, so main series such as One Piece and Bleach appear first instead of only five films and specials. Playback now tries MegaPlay (exact requested language, with subtitles) first; AnimeGG moves later because its video server certificate expired. Home, details and episodes are unchanged.",
-        "1.0.1: Owner-approved public release — implemented the advertised discovery home (hero + Trending/Popular/Airing/Latest rows with feed pages) and fixed home cards missing artwork.",
-        "1.0.0: Official JustAnime (justanime.to) comprehensive anime streaming catalogue with high-speed direct MP4 and HLS video playback",
-        "1.0.0: Dual audio synchronization for SUB and DUB tracks across multiple resolvers (AnimeGG, AniNeko, MegaPlay)",
-        "1.0.0: AniList metadata integration, rich synopsis, episode descriptions, and thumbnails",
-        "1.0.0: Complete WebVTT subtitle tracks and chapter skip markers",
-        "1.0.0: Discovery feeds for Trending, Popular, and Recent anime releases"
       ]
     },
     {
